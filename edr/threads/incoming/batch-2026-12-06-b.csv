@@ -1,0 +1,64 @@
+id,post_at_et,text,image,notes
+grok-2026-12-06-08,2026-12-11 12:10,"Red Bull Winter Edition Spiced Pear: would you try it?
+
+The label lists 80 mg caffeine per 8.4 fl oz can. The sugar and calories are on its page.
+
+Had one? Add your member rating, then see how it compares with the other winter cans.
+
+https://energydrinkratings.com/drinks/red-bull-the-winter-edition-spiced-pear?utm_source=threads&utm_medium=social&utm_campaign=edr_daily_2026_12_11&utm_content=spiced-pear
+
+For adults.",edr/threads/images/EDR-THREADS-2026-12-11-spiced-pear.png,"Live-checked Dec 6, 2026 (HTTP 200): page lists 80mg caffeine per 8.4 fl oz, 28g sugar, 113 calories. Caption gives only the caffeine label figure and does not mention rating count (page shows few ratings). Graphic: real can photo cutout from the drink page. Re-verified live Dec 6, 2026 ~2:15 PM ET (HTTP 200, figures unchanged). Reissue of the 7 rows meant for batch-2026-12-06.csv, which landed on main empty; new ids per README."
+grok-2026-12-06-09,2026-12-12 10:40,"Packing cans for the holiday drive?
+
+We lined up the cans people reach for on long trips, with the caffeine on each label and what members say about them. One of the usual suspects may surprise you.
+
+See which cans made the list.
+
+https://energydrinkratings.com/blog/holiday-travel-cans?utm_source=threads&utm_medium=social&utm_campaign=edr_daily_2026_12_12&utm_content=holiday-travel-cans
+
+For adults.",edr/threads/images/EDR-THREADS-2026-12-12-holiday-road-trip.png,"Live-checked Dec 6, 2026 (HTTP 200). Caption teases the blog and gives no scores, no names beyond the graphic, and no health framing. Graphic: real can photos of Red Bull Original, Celsius Sparkling Orange, Monster Energy Original Green. Re-verified live Dec 6, 2026 ~2:15 PM ET (HTTP 200, figures unchanged). Reissue of the 7 rows meant for batch-2026-12-06.csv, which landed on main empty; new ids per README."
+grok-2026-12-06-10,2026-12-13 15:30,"Monster vs Red Bull: which can packs more caffeine?
+
+The two biggest names, side by side: caffeine, sugar and member ratings. The gap is bigger than you might guess, and the can sizes are not the same.
+
+See the full comparison.
+
+https://energydrinkratings.com/compare/monster-vs-red-bull?utm_source=threads&utm_medium=social&utm_campaign=edr_daily_2026_12_13&utm_content=monster-vs-red-bull
+
+For adults.",edr/threads/images/EDR-THREADS-2026-12-13-monster-vs-red-bull.png,"Live-checked Dec 6, 2026 (HTTP 200): page says Monster 160mg (16 fl oz) vs Red Bull 80mg (8.4 fl oz). Caption does not reveal which is higher or any figure. Graphic: real can photos of Monster Energy Original Green and Red Bull Original. Re-verified live Dec 6, 2026 ~2:15 PM ET (HTTP 200, figures unchanged). Reissue of the 7 rows meant for batch-2026-12-06.csv, which landed on main empty; new ids per README."
+grok-2026-12-06-11,2026-12-14 09:45,"Finals week: which flavor gets you through?
+
+Members have been rating the flavors students reach for, and there are new versions of a few old favorites.
+
+See the flavors members rate highest.
+
+https://energydrinkratings.com/blog/finals-week-flavors?utm_source=threads&utm_medium=social&utm_campaign=edr_daily_2026_12_14&utm_content=finals-week-flavors
+
+For adults.",edr/threads/images/EDR-THREADS-2026-12-14-finals-week.png,"Live-checked Dec 6, 2026 (HTTP 200): page description says these are the flavors members are rating highest right now, plus new versions of student favorites. Caption names no winner. Graphic uses real can photos (Ghost Swedish Fish, Bang Black Cherry Vanilla, Ghost Blueberry Cream); pill reads 'See the top flavors' and does not claim those cans are the top-rated. Celsius Fuji Apple Pear can removed because its label text includes a 'burns body fat' claim. Re-verified live Dec 6, 2026 ~2:15 PM ET (HTTP 200, figures unchanged). Reissue of the 7 rows meant for batch-2026-12-06.csv, which landed on main empty; new ids per README."
+grok-2026-12-06-12,2026-12-15 17:10,"A winter colada energy drink: yes or no?
+
+Nello Energy Winter Colada has 150 mg caffeine per 12 fl oz can, per the label, and no sugar.
+
+Tried it? Add your member rating and see how it compares with the other Nello flavors.
+
+https://energydrinkratings.com/drinks/nello-energy-winter-colada?utm_source=threads&utm_medium=social&utm_campaign=edr_daily_2026_12_15&utm_content=nello-winter-colada
+
+For adults.",edr/threads/images/EDR-THREADS-2026-12-15-nello-winter-colada.png,"Live-checked Dec 6, 2026 (HTTP 200): page lists 150mg caffeine per 12 fl oz, zero sugar, 10 calories; 5 other Nello Energy flavors. Caption uses label figures only, no rating count. Graphic: real can photo cutout from the drink page. Re-verified live Dec 6, 2026 ~2:15 PM ET (HTTP 200, figures unchanged). Reissue of the 7 rows meant for batch-2026-12-06.csv, which landed on main empty; new ids per README."
+grok-2026-12-06-13,2026-12-16 11:20,"Old favorite or new winter can?
+
+Before you grab the next one, check what members actually rate it. Energy Drink Ratings has the caffeine and sugar from each label, plus ratings from people who drank the can.
+
+See how your usual stacks up.
+
+https://energydrinkratings.com/?utm_source=threads&utm_medium=social&utm_campaign=edr_daily_2026_12_16&utm_content=home
+
+For adults.",edr/threads/images/EDR-THREADS-2026-12-16-whats-in-your-cart.png,"Homepage post (utm_content=home), the twice-a-week homepage link. Live-checked Dec 6, 2026 (HTTP 200). Graphic: real can photos of Ghost Watermelon, Red Bull Winter Edition Pistachio & Berries, Alani Nu Winter Wonderland Sugar Cookie, ZOA Holiday Punch, Bang Black Cherry Vanilla; no scores on image. Re-verified live Dec 6, 2026 ~2:15 PM ET (HTTP 200, figures unchanged). Reissue of the 7 rows meant for batch-2026-12-06.csv, which landed on main empty; new ids per README."
+grok-2026-12-06-14,2026-12-17 14:30,"What's the most common energy drink flavor?
+
+We sorted more than a thousand cans into flavor families and counted them. Citrus, berry and tropical are in the mix, but which one leads?
+
+Guess first, then see the full count.
+
+https://energydrinkratings.com/blog/most-common-energy-drink-flavors?utm_source=threads&utm_medium=social&utm_campaign=edr_daily_2026_12_17&utm_content=most-common-flavors
+
+For adults.",edr/threads/images/EDR-THREADS-2026-12-17-most-common-flavor.png,"Live-checked Dec 6, 2026 (HTTP 200): page says citrus, berry and tropical lead the 1,082 drinks with a flavor family, 14 families. Caption names the three families (as on the page description) but not the winner or any counts. Graphic: real can photos of Celsius Sparkling Orange, Ghost Watermelon, Bang Black Cherry Vanilla. Re-verified live Dec 6, 2026 ~2:15 PM ET (HTTP 200, figures unchanged). Reissue of the 7 rows meant for batch-2026-12-06.csv, which landed on main empty; new ids per README."

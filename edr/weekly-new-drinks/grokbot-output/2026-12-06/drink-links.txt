@@ -1,0 +1,14 @@
+Checked 2026-12-06 ~1:45 PM ET: HTTP status. Caffeine/sugar/calories/size in the page title+body match the manifest; each featured drink page says "Nobody has rated this yet".
+https://energydrinkratings.com/brands/good-daze?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_06&utm_content=good-daze  200
+https://energydrinkratings.com/brands/good-daze?utm_source=pinterest&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_06&utm_content=good-daze  200
+https://energydrinkratings.com/brands/good-daze?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_06&utm_content=good-daze  200
+https://energydrinkratings.com/brands/ways-energy?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_06&utm_content=ways-energy  200
+https://energydrinkratings.com/brands/ways-energy?utm_source=pinterest&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_06&utm_content=ways-energy  200
+https://energydrinkratings.com/brands/ways-energy?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_06&utm_content=ways-energy  200
+https://energydrinkratings.com/drinks/good-daze-champagne  200
+https://energydrinkratings.com/drinks/good-daze-lime  200
+https://energydrinkratings.com/drinks/good-daze-strawberry  200
+https://energydrinkratings.com/drinks/ways-energy-engage-frozen-lime  200
+https://energydrinkratings.com/drinks/ways-energy-rescue-orange-cream  200
+https://energydrinkratings.com/drinks/ways-energy-respond-pomegranate-peach  200
+https://energydrinkratings.com/drinks/ways-energy-revive-cherry-lime-aid  200

@@ -1,0 +1,61 @@
+{
+ "status": "DRAFTS",
+ "batch": "2026-11-29",
+ "themes": [
+  {
+   "theme": "01-mother",
+   "batch": "2026-11-29",
+   "link": "https://energydrinkratings.com/brands/mother",
+   "utm": {
+    "facebook": "https://energydrinkratings.com/brands/mother?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_11_29&utm_content=mother",
+    "threads": "https://energydrinkratings.com/brands/mother?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_11_29&utm_content=mother",
+    "pinterest": "https://energydrinkratings.com/brands/mother?utm_source=pinterest&utm_medium=social&utm_campaign=edr_weekly_new_2026_11_29&utm_content=mother"
+   },
+   "facebook": "Mother is now on Energy Drink Ratings, with 13 flavors added to the catalog. Three to start with:\n\u2022 Original\n\u2022 Frosty Berry\n\u2022 Lava Guava\n\nLabel values per 16.9 fl oz can: Original 160 mg caffeine, Frosty Berry 160 mg, Lava Guava 150 mg. Sugar runs from 51 g to 74 g across these three.\n\nNone of the three has a member rating yet. Tried one? Yours could be the first.\n\nOriginal, Frosty Berry or Lava Guava: which would you rate first?\n\nLink in the first comment.\n\nFor adults.",
+   "facebookFirstComment": "https://energydrinkratings.com/brands/mother?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_11_29&utm_content=mother",
+   "threads": "New on EDR: Mother, with 13 flavors added to the catalog.\n\nOriginal and Frosty Berry list 160 mg caffeine per 16.9 fl oz can. Lava Guava lists 150 mg.\n\nNo member ratings on these three yet. Original, Frosty Berry or Lava Guava: which gets your first rating?\n\nhttps://energydrinkratings.com/brands/mother?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_11_29&utm_content=mother\n\nFor adults.",
+   "pinterest": {
+    "title": "Mother energy drink flavors on EDR: Original, Frosty Berry or Lava Guava?",
+    "description": "Mother is now on Energy Drink Ratings with 13 flavors added to the catalog. Label values per 16.9 fl oz can: Original 160 mg caffeine, Frosty Berry 160 mg, Lava Guava 150 mg. See every flavor and add the first member rating.",
+    "alt": "Three Mother energy drink cans standing on a dark counter in purple and red light: purple Frosty Berry, red Original and plum Lava Guava, under the headline 'New on EDR: Mother'.",
+    "board": "Energy Drinks"
+   },
+   "graphics": {
+    "pinterest": "graphics/01-mother-pinterest-1000x1500.jpg",
+    "square": "graphics/01-mother-square-1000.jpg"
+   },
+   "drinks": [
+    "mother-original",
+    "mother-frosty-berry",
+    "mother-lava-guava"
+   ]
+  },
+  {
+   "theme": "02-stacker2-dirty-soda",
+   "batch": "2026-11-29",
+   "link": "https://energydrinkratings.com/brands/stacker2",
+   "utm": {
+    "facebook": "https://energydrinkratings.com/brands/stacker2?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_11_29&utm_content=stacker2",
+    "threads": "https://energydrinkratings.com/brands/stacker2?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_11_29&utm_content=stacker2",
+    "pinterest": "https://energydrinkratings.com/brands/stacker2?utm_source=pinterest&utm_medium=social&utm_campaign=edr_weekly_new_2026_11_29&utm_content=stacker2"
+   },
+   "facebook": "Dirty soda, but make it an energy drink. Two Stacker2 Dirty Energy Soda flavors were added to the Energy Drink Ratings catalog:\n\u2022 Zero Sugar Blue Razz Cream\n\u2022 Zero Sugar Root Beer Cream\n\nLabel values per 12 fl oz can, same for both: 150 mg caffeine, 0 g sugar, 0 calories.\n\nNeither has a member rating yet. Your rating could be the first.\n\nBlue Razz Cream or Root Beer Cream: which are you opening first?\n\nLink in the first comment.\n\nFor adults.",
+   "facebookFirstComment": "https://energydrinkratings.com/brands/stacker2?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_11_29&utm_content=stacker2",
+   "threads": "Two Stacker2 Dirty Energy Sodas just landed in the EDR catalog: Zero Sugar Blue Razz Cream and Zero Sugar Root Beer Cream.\n\nBoth list 150 mg caffeine, 0 g sugar and 0 calories per 12 fl oz can.\n\nNo member ratings yet. Blue Razz Cream or Root Beer Cream?\n\nhttps://energydrinkratings.com/brands/stacker2?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_11_29&utm_content=stacker2\n\nFor adults.",
+   "pinterest": {
+    "title": "Stacker2 Dirty Energy Soda: Blue Razz Cream or Root Beer Cream?",
+    "description": "Two Stacker2 Dirty Energy Soda flavors are now on Energy Drink Ratings: Zero Sugar Blue Razz Cream and Zero Sugar Root Beer Cream. Label values per 12 fl oz can: 150 mg caffeine, 0 g sugar, 0 calories each. See them and add the first member rating.",
+    "alt": "Two Stacker2 Dirty Energy Soda cans on a dark blue counter: Blue Razz Cream with a snow cone illustration and Root Beer Cream with a float illustration, under the headline 'Blue Razz Cream or Root Beer Cream?'.",
+    "board": "Energy Drinks"
+   },
+   "graphics": {
+    "pinterest": "graphics/02-stacker2-dirty-soda-pinterest-1000x1500.jpg",
+    "square": "graphics/02-stacker2-dirty-soda-square-1000.jpg"
+   },
+   "drinks": [
+    "stacker2-dirty-energy-soda-zero-sugar-blue-razz-cream",
+    "stacker2-dirty-energy-soda-zero-sugar-root-beer-cream"
+   ]
+  }
+ ]
+}

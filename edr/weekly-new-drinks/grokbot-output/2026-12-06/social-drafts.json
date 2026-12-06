@@ -1,0 +1,63 @@
+{
+ "status": "DRAFTS",
+ "batch": "2026-12-06",
+ "themes": [
+  {
+   "theme": "03-ways-energy",
+   "batch": "2026-12-06",
+   "link": "https://energydrinkratings.com/brands/ways-energy",
+   "utm": {
+    "facebook": "https://energydrinkratings.com/brands/ways-energy?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_06&utm_content=ways-energy",
+    "threads": "https://energydrinkratings.com/brands/ways-energy?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_06&utm_content=ways-energy",
+    "pinterest": "https://energydrinkratings.com/brands/ways-energy?utm_source=pinterest&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_06&utm_content=ways-energy"
+   },
+   "facebook": "WAYS Energy is now on Energy Drink Ratings, with 4 flavors added to the catalog:\n\u2022 Engage Frozen Lime\n\u2022 Rescue Orange Cream\n\u2022 Respond Pomegranate Peach\n\u2022 Revive Cherry Lime-Aid\n\nLabel values per 12 fl oz can, same for all four: 200 mg caffeine and 0 g sugar. Calories are 5 per can, or 10 for Revive.\n\nNone of them has a member rating yet. Tried one? Yours could be the first.\n\nWhich flavor would you rate first?\n\nLink in the first comment.\n\nFor adults.",
+   "facebookFirstComment": "https://energydrinkratings.com/brands/ways-energy?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_06&utm_content=ways-energy",
+   "threads": "New on EDR: WAYS Energy, 4 flavors in the catalog.\n\nEngage, Rescue, Respond and Revive all list 200 mg caffeine and 0 g sugar per 12 fl oz can.\n\nNo member ratings yet. Which one gets your first rating?\n\nhttps://energydrinkratings.com/brands/ways-energy?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_06&utm_content=ways-energy\n\nFor adults.",
+   "pinterest": {
+    "title": "WAYS Energy flavors on EDR: Engage, Rescue, Respond or Revive?",
+    "description": "WAYS Energy is now on Energy Drink Ratings with 4 flavors: Engage Frozen Lime, Rescue Orange Cream, Respond Pomegranate Peach and Revive Cherry Lime-Aid. Label values per 12 fl oz can: 200 mg caffeine and 0 g sugar for each. See all four and add the first member rating.",
+    "alt": "Four WAYS Energy cans in a row on a dark counter: green Engage Frozen Lime, orange Rescue Orange Cream, blue Respond Pomegranate Peach and red Revive Cherry Lime-Aid, under the headline 'New on EDR: WAYS Energy'.",
+    "board": "Energy Drinks"
+   },
+   "graphics": {
+    "pinterest": "graphics/03-ways-energy-pinterest-1000x1500.jpg",
+    "square": "graphics/03-ways-energy-square-1000.jpg"
+   },
+   "drinks": [
+    "ways-energy-engage-frozen-lime",
+    "ways-energy-rescue-orange-cream",
+    "ways-energy-respond-pomegranate-peach",
+    "ways-energy-revive-cherry-lime-aid"
+   ]
+  },
+  {
+   "theme": "04-good-daze",
+   "batch": "2026-12-06",
+   "link": "https://energydrinkratings.com/brands/good-daze",
+   "utm": {
+    "facebook": "https://energydrinkratings.com/brands/good-daze?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_06&utm_content=good-daze",
+    "threads": "https://energydrinkratings.com/brands/good-daze?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_06&utm_content=good-daze",
+    "pinterest": "https://energydrinkratings.com/brands/good-daze?utm_source=pinterest&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_06&utm_content=good-daze"
+   },
+   "facebook": "Good Daze is now on Energy Drink Ratings, with 5 flavors added to the catalog. Three to start with:\n\u2022 Champagne\n\u2022 Strawberry\n\u2022 Lime\n\nLabel values per 12 fl oz can, same for all five: 200 mg caffeine, 0 g sugar, 0 calories.\n\nNone of them has a member rating yet. Tried one? Yours could be the first.\n\nChampagne, Strawberry or Lime: which would you rate first?\n\nLink in the first comment.\n\nFor adults.",
+   "facebookFirstComment": "https://energydrinkratings.com/brands/good-daze?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_06&utm_content=good-daze",
+   "threads": "Good Daze is new to the EDR catalog, with 5 flavors added.\n\nChampagne, Strawberry and Lime each list 200 mg caffeine, 0 g sugar and 0 calories per 12 fl oz can.\n\nNo member ratings yet. Which flavor gets your first rating?\n\nhttps://energydrinkratings.com/brands/good-daze?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_06&utm_content=good-daze\n\nFor adults.",
+   "pinterest": {
+    "title": "Good Daze energy drink flavors on EDR: Champagne, Strawberry or Lime?",
+    "description": "Good Daze is now on Energy Drink Ratings with 5 flavors added to the catalog. Label values per 12 fl oz can: 200 mg caffeine, 0 g sugar and 0 calories for each. See Champagne, Strawberry, Lime and the rest, and add the first member rating.",
+    "alt": "Three white Good Daze energy drink cans with colored tops on a dark counter: Strawberry, Champagne and Lime, under the headline 'Good Daze is new on EDR'.",
+    "board": "Energy Drinks"
+   },
+   "graphics": {
+    "pinterest": "graphics/04-good-daze-pinterest-1000x1500.jpg",
+    "square": "graphics/04-good-daze-square-1000.jpg"
+   },
+   "drinks": [
+    "good-daze-champagne",
+    "good-daze-strawberry",
+    "good-daze-lime"
+   ]
+  }
+ ]
+}

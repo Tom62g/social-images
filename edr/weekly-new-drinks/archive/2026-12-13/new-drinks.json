@@ -1,0 +1,1795 @@
+{
+  "status": "new-drinks",
+  "generatedAt": "2026-12-13T18:11:52.635Z",
+  "runDate": "2026-12-13",
+  "weekLabel": "Dec 6 to Dec 13",
+  "windowStart": "2026-12-06",
+  "count": 65,
+  "dateBasis": "last update of the page when first seen live (approximate to the day)",
+  "site": "https://energydrinkratings.com",
+  "newPageUrl": "https://energydrinkratings.com/new",
+  "posterFile": "poster.png",
+  "posterUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/poster.png",
+  "rawBase": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/",
+  "note": "Facts are label values from EnergyDrinkRatings. Quote caffeine and sugar as labeled, attribute to EnergyDrinkRatings, and do not call any caffeine amount safe for a particular person. datePublished is the day the drink went live for visitors (approximate to the day: the site keeps no separate publish timestamp); liveDetectedOn is the run that first saw it live.",
+  "drinks": [
+    {
+      "name": "Wired X-344 Berry Rush",
+      "brand": "Wired",
+      "slug": "wired-x-344-berry-rush",
+      "datePublished": "2026-12-11",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/wired-x-344-berry-rush",
+      "trackedUrl": "https://energydrinkratings.com/drinks/wired-x-344-berry-rush?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=wired-x-344-berry-rush",
+      "imageFile": "images/wired-x-344-berry-rush.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/wired-x-344-berry-rush.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/76dfe3ef-8816-4cda-9e5c-eeb9bc5a17b4-front-single-2026-12-11.jpg",
+      "whatsNew": "First Wired drink on the site. 344 mg caffeine per 16 fl oz, 50 g sugar, 200 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "344 mg caffeine",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 344,
+        "sugarG": 50,
+        "calories": 200,
+        "servingSizeFlOz": 16,
+        "sugarFree": false,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Spike Hardcore Energy Original",
+      "brand": "Spike",
+      "slug": "spike-hardcore-energy-original",
+      "datePublished": "2026-12-11",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/spike-hardcore-energy-original",
+      "trackedUrl": "https://energydrinkratings.com/drinks/spike-hardcore-energy-original?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=spike-hardcore-energy-original",
+      "imageFile": "images/spike-hardcore-energy-original.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/spike-hardcore-energy-original.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/2e54624a-3346-4052-9b59-c360fb008a99-front-single-2026-12-11.jpg",
+      "whatsNew": "First Spike drink on the site. 350 mg caffeine per 16 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "350 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 350,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Ola Maté Berry Coconut Lavender",
+      "brand": "Ola Maté",
+      "slug": "ola-mate-berry-coconut-lavender",
+      "datePublished": "2026-12-11",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/ola-mate-berry-coconut-lavender",
+      "trackedUrl": "https://energydrinkratings.com/drinks/ola-mate-berry-coconut-lavender?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=ola-mate-berry-coconut-lavender",
+      "imageFile": "images/ola-mate-berry-coconut-lavender.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/ola-mate-berry-coconut-lavender.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/c0c6e5fd-9c1a-4e55-8f87-45901be324cc-front-single-2026-12-11.jpg",
+      "whatsNew": "First Ola Maté drink on the site. 125 mg caffeine per 12 fl oz, 2 g sugar, 20 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "125 mg caffeine",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 125,
+        "sugarG": 2,
+        "calories": 20,
+        "servingSizeFlOz": 12,
+        "sugarFree": false,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Mōcean White Peach",
+      "brand": "Mōcean",
+      "slug": "mocean-white-peach",
+      "datePublished": "2026-12-11",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/mocean-white-peach",
+      "trackedUrl": "https://energydrinkratings.com/drinks/mocean-white-peach?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=mocean-white-peach",
+      "imageFile": "images/mocean-white-peach.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/mocean-white-peach.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/7af1b54f-9d19-4a51-8a55-f851075a653f-front-single-2026-12-11.jpg",
+      "whatsNew": "New brand on the site: Mōcean (4 flavors added in this update). 130 mg caffeine per 12 fl oz, zero sugar, 10 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "130 mg caffeine",
+        "zero sugar"
+      ],
+      "facts": {
+        "caffeineMg": 130,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Mōcean Strawberry Guava",
+      "brand": "Mōcean",
+      "slug": "mocean-strawberry-guava",
+      "datePublished": "2026-12-11",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/mocean-strawberry-guava",
+      "trackedUrl": "https://energydrinkratings.com/drinks/mocean-strawberry-guava?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=mocean-strawberry-guava",
+      "imageFile": "images/mocean-strawberry-guava.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/mocean-strawberry-guava.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/15662d10-2183-41b4-9d68-bb8061a3ef56-front-single-2026-12-11.jpg",
+      "whatsNew": "New brand on the site: Mōcean (4 flavors added in this update). 130 mg caffeine per 12 fl oz, zero sugar, 10 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "130 mg caffeine",
+        "zero sugar"
+      ],
+      "facts": {
+        "caffeineMg": 130,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Mōcean Mandarin",
+      "brand": "Mōcean",
+      "slug": "mocean-mandarin",
+      "datePublished": "2026-12-11",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/mocean-mandarin",
+      "trackedUrl": "https://energydrinkratings.com/drinks/mocean-mandarin?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=mocean-mandarin",
+      "imageFile": "images/mocean-mandarin.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/mocean-mandarin.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/59e88d5e-348a-4a0a-8d1a-eca91db4f29c-front-single-2026-12-11.jpg",
+      "whatsNew": "New brand on the site: Mōcean (4 flavors added in this update). 130 mg caffeine per 12 fl oz, zero sugar, 10 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "130 mg caffeine",
+        "zero sugar"
+      ],
+      "facts": {
+        "caffeineMg": 130,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Mōcean Blueberry Pom",
+      "brand": "Mōcean",
+      "slug": "mocean-blueberry-pom",
+      "datePublished": "2026-12-11",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/mocean-blueberry-pom",
+      "trackedUrl": "https://energydrinkratings.com/drinks/mocean-blueberry-pom?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=mocean-blueberry-pom",
+      "imageFile": "images/mocean-blueberry-pom.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/mocean-blueberry-pom.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/166a3c00-109d-432c-90b4-2f9f041a469b-front-single-2026-12-11.jpg",
+      "whatsNew": "New brand on the site: Mōcean (4 flavors added in this update). 130 mg caffeine per 12 fl oz, zero sugar, 15 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "130 mg caffeine",
+        "zero sugar"
+      ],
+      "facts": {
+        "caffeineMg": 130,
+        "sugarG": 0,
+        "calories": 15,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "oHHo Energy Raspberry Lemon",
+      "brand": "oHHo Energy",
+      "slug": "ohho-energy-raspberry-lemon",
+      "datePublished": "2026-12-11",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/ohho-energy-raspberry-lemon",
+      "trackedUrl": "https://energydrinkratings.com/drinks/ohho-energy-raspberry-lemon?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=ohho-energy-raspberry-lemon",
+      "imageFile": "images/ohho-energy-raspberry-lemon.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/ohho-energy-raspberry-lemon.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/6b48a4d3-928a-477d-8733-160d0d0e8138-front-single-2026-12-11.jpg",
+      "whatsNew": "New brand on the site: oHHo Energy (3 flavors added in this update). 80 mg caffeine per 12 fl oz, 5 g sugar, 35 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "80 mg caffeine",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 80,
+        "sugarG": 5,
+        "calories": 35,
+        "servingSizeFlOz": 12,
+        "sugarFree": false,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "oHHo Energy Apple Ginger",
+      "brand": "oHHo Energy",
+      "slug": "ohho-energy-apple-ginger",
+      "datePublished": "2026-12-11",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/ohho-energy-apple-ginger",
+      "trackedUrl": "https://energydrinkratings.com/drinks/ohho-energy-apple-ginger?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=ohho-energy-apple-ginger",
+      "imageFile": "images/ohho-energy-apple-ginger.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/ohho-energy-apple-ginger.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/eb3fcd75-d51b-4acb-9dd4-b96226fc49ca-front-single-2026-12-11.jpg",
+      "whatsNew": "New brand on the site: oHHo Energy (3 flavors added in this update). 80 mg caffeine per 12 fl oz, 5 g sugar, 30 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "80 mg caffeine",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 80,
+        "sugarG": 5,
+        "calories": 30,
+        "servingSizeFlOz": 12,
+        "sugarFree": false,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "oHHo Energy Blood Orange Pomegranate",
+      "brand": "oHHo Energy",
+      "slug": "ohho-energy-blood-orange-pomegranate",
+      "datePublished": "2026-12-11",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/ohho-energy-blood-orange-pomegranate",
+      "trackedUrl": "https://energydrinkratings.com/drinks/ohho-energy-blood-orange-pomegranate?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=ohho-energy-blood-orange-pomegranate",
+      "imageFile": "images/ohho-energy-blood-orange-pomegranate.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/ohho-energy-blood-orange-pomegranate.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/d0b1cba9-eb3c-4825-9976-f36425f26974-front-single-2026-12-11.jpg",
+      "whatsNew": "New brand on the site: oHHo Energy (3 flavors added in this update). 80 mg caffeine per 12 fl oz, 5 g sugar, 35 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "80 mg caffeine",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 80,
+        "sugarG": 5,
+        "calories": 35,
+        "servingSizeFlOz": 12,
+        "sugarFree": false,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "C4 Energy Cereal Minis Berry Da Loot",
+      "brand": "Cellucor",
+      "slug": "c4-energy-cereal-minis-berry-da-loot",
+      "datePublished": "2026-12-11",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/c4-energy-cereal-minis-berry-da-loot",
+      "trackedUrl": "https://energydrinkratings.com/drinks/c4-energy-cereal-minis-berry-da-loot?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=c4-energy-cereal-minis-berry-da-loot",
+      "imageFile": "images/c4-energy-cereal-minis-berry-da-loot.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/c4-energy-cereal-minis-berry-da-loot.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/aeb0eadc-94fe-42ee-a371-a87e1a189ce4-front-single-2026-12-11.jpg",
+      "whatsNew": "New Cellucor flavor; the site now lists 60 Cellucor drinks. 100 mg caffeine per 8.4 fl oz, zero sugar, 0 calories, carbonated (label values). 1 rating so far.",
+      "tags": [
+        "100 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 100,
+        "sugarG": 0,
+        "calories": 0,
+        "servingSizeFlOz": 8.4,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 1
+    },
+    {
+      "name": "C4 Energy Cereal Minis Buzzin' Honey O's",
+      "brand": "Cellucor",
+      "slug": "c4-energy-cereal-minis-buzzin-honey-os",
+      "datePublished": "2026-12-11",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/c4-energy-cereal-minis-buzzin-honey-os",
+      "trackedUrl": "https://energydrinkratings.com/drinks/c4-energy-cereal-minis-buzzin-honey-os?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=c4-energy-cereal-minis-buzzin-honey-os",
+      "imageFile": "images/c4-energy-cereal-minis-buzzin-honey-os.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/c4-energy-cereal-minis-buzzin-honey-os.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/a38108de-ffef-4eb1-9082-b91e6f2afccc-front-single-2026-12-11.jpg",
+      "whatsNew": "New Cellucor flavor; the site now lists 60 Cellucor drinks. 100 mg caffeine per 8.4 fl oz, zero sugar, 0 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "100 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 100,
+        "sugarG": 0,
+        "calories": 0,
+        "servingSizeFlOz": 8.4,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Lucky Energy Mandarin",
+      "brand": "Lucky Energy",
+      "slug": "lucky-energy-mandarin",
+      "datePublished": "2026-12-11",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/lucky-energy-mandarin",
+      "trackedUrl": "https://energydrinkratings.com/drinks/lucky-energy-mandarin?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=lucky-energy-mandarin",
+      "imageFile": "images/lucky-energy-mandarin.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/lucky-energy-mandarin.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/f55302cf-e9ea-4146-8cdd-d3f4ef6ec9f4-front-single-2026-12-11.jpg",
+      "whatsNew": "New Lucky Energy flavor; the site now lists 14 Lucky Energy drinks. 200 mg caffeine per 16 fl oz, zero sugar, 0 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "200 mg caffeine",
+        "zero sugar"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 0,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Ekkovision Pineapple Gummy",
+      "brand": "Ekkovision",
+      "slug": "ekkovision-pineapple-gummy",
+      "datePublished": "2026-12-10",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/ekkovision-pineapple-gummy",
+      "trackedUrl": "https://energydrinkratings.com/drinks/ekkovision-pineapple-gummy?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=ekkovision-pineapple-gummy",
+      "imageFile": "images/ekkovision-pineapple-gummy.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/ekkovision-pineapple-gummy.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/d93517f6-c562-45b8-87ec-968586738ec2-front-single-2026-12-10.jpg",
+      "whatsNew": "New Ekkovision flavor; the site now lists 5 Ekkovision drinks. 200 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Ryse Fuel Tangy Orange",
+      "brand": "Ryse Fuel",
+      "slug": "ryse-fuel-tangy-orange",
+      "datePublished": "2026-12-10",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/ryse-fuel-tangy-orange",
+      "trackedUrl": "https://energydrinkratings.com/drinks/ryse-fuel-tangy-orange?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=ryse-fuel-tangy-orange",
+      "imageFile": "images/ryse-fuel-tangy-orange.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/ryse-fuel-tangy-orange.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/9f16dca1-baaf-4c7c-a678-9c4ecb1e5cb5-front-single-2026-12-10.jpg",
+      "whatsNew": "New Ryse Fuel flavor; the site now lists 31 Ryse Fuel drinks. 200 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). 1 rating so far.",
+      "tags": [
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 1
+    },
+    {
+      "name": "Ryse Fuel Classic Grape",
+      "brand": "Ryse Fuel",
+      "slug": "ryse-fuel-classic-grape",
+      "datePublished": "2026-12-10",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/ryse-fuel-classic-grape",
+      "trackedUrl": "https://energydrinkratings.com/drinks/ryse-fuel-classic-grape?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=ryse-fuel-classic-grape",
+      "imageFile": "images/ryse-fuel-classic-grape.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/ryse-fuel-classic-grape.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/9af72eec-ea21-44f7-ad29-a0975017de2d-front-single-2026-12-10.jpg",
+      "whatsNew": "New Ryse Fuel flavor; the site now lists 31 Ryse Fuel drinks. 200 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Ryse Fuel Fruit Punch",
+      "brand": "Ryse Fuel",
+      "slug": "ryse-fuel-fruit-punch",
+      "datePublished": "2026-12-10",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/ryse-fuel-fruit-punch",
+      "trackedUrl": "https://energydrinkratings.com/drinks/ryse-fuel-fruit-punch?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=ryse-fuel-fruit-punch",
+      "imageFile": "images/ryse-fuel-fruit-punch.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/ryse-fuel-fruit-punch.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/b7b4493a-49a9-4e59-920f-7fecd66bd5f0-front-single-2026-12-10.jpg",
+      "whatsNew": "New Ryse Fuel flavor; the site now lists 31 Ryse Fuel drinks. 200 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "P90X Fast-Acting Energy Cherry Limeade",
+      "brand": "P90X",
+      "slug": "p90x-fast-acting-energy-cherry-limeade",
+      "datePublished": "2026-12-10",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/p90x-fast-acting-energy-cherry-limeade",
+      "trackedUrl": "https://energydrinkratings.com/drinks/p90x-fast-acting-energy-cherry-limeade?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=p90x-fast-acting-energy-cherry-limeade",
+      "imageFile": "images/p90x-fast-acting-energy-cherry-limeade.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/p90x-fast-acting-energy-cherry-limeade.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/0505fe99-77e5-490e-9541-529dde1e75fd-front-single-2026-12-10.jpg",
+      "whatsNew": "New brand on the site: P90X (4 flavors added in this update). 200 mg caffeine per 12 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "P90X Fast-Acting Energy Tropical Mango",
+      "brand": "P90X",
+      "slug": "p90x-fast-acting-energy-tropical-mango",
+      "datePublished": "2026-12-10",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/p90x-fast-acting-energy-tropical-mango",
+      "trackedUrl": "https://energydrinkratings.com/drinks/p90x-fast-acting-energy-tropical-mango?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=p90x-fast-acting-energy-tropical-mango",
+      "imageFile": "images/p90x-fast-acting-energy-tropical-mango.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/p90x-fast-acting-energy-tropical-mango.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/efcb3d2c-22c9-43cb-b2a2-e3663e841032-front-single-2026-12-10.jpg",
+      "whatsNew": "New brand on the site: P90X (4 flavors added in this update). 200 mg caffeine per 12 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "P90X Fast-Acting Energy Strawberry Watermelon",
+      "brand": "P90X",
+      "slug": "p90x-fast-acting-energy-strawberry-watermelon",
+      "datePublished": "2026-12-10",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/p90x-fast-acting-energy-strawberry-watermelon",
+      "trackedUrl": "https://energydrinkratings.com/drinks/p90x-fast-acting-energy-strawberry-watermelon?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=p90x-fast-acting-energy-strawberry-watermelon",
+      "imageFile": "images/p90x-fast-acting-energy-strawberry-watermelon.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/p90x-fast-acting-energy-strawberry-watermelon.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/a2fa75b6-b7b0-4cc9-a31f-02410087a687-front-single-2026-12-10.jpg",
+      "whatsNew": "New brand on the site: P90X (4 flavors added in this update). 200 mg caffeine per 12 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "P90X Fast-Acting Energy Blue Raspberry",
+      "brand": "P90X",
+      "slug": "p90x-fast-acting-energy-blue-raspberry",
+      "datePublished": "2026-12-10",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/p90x-fast-acting-energy-blue-raspberry",
+      "trackedUrl": "https://energydrinkratings.com/drinks/p90x-fast-acting-energy-blue-raspberry?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=p90x-fast-acting-energy-blue-raspberry",
+      "imageFile": "images/p90x-fast-acting-energy-blue-raspberry.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/p90x-fast-acting-energy-blue-raspberry.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/6f46e20e-b83c-4b36-8f11-cb4c50f7e96e-front-single-2026-12-10.jpg",
+      "whatsNew": "New brand on the site: P90X (4 flavors added in this update). 200 mg caffeine per 12 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Oath Energy + Protein Watermelon Rush",
+      "brand": "Oath",
+      "slug": "oath-energy-protein-watermelon-rush",
+      "datePublished": "2026-12-10",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/oath-energy-protein-watermelon-rush",
+      "trackedUrl": "https://energydrinkratings.com/drinks/oath-energy-protein-watermelon-rush?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=oath-energy-protein-watermelon-rush",
+      "imageFile": "images/oath-energy-protein-watermelon-rush.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/oath-energy-protein-watermelon-rush.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/2454615a-76c6-4e6d-8cb9-3a48807dab43-front-single-2026-12-10.jpg",
+      "whatsNew": "New brand on the site: Oath (4 flavors added in this update). 100 mg caffeine per 12 fl oz, zero sugar, 45 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "100 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 100,
+        "sugarG": 0,
+        "calories": 45,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Oath Energy + Protein Summer Citrus",
+      "brand": "Oath",
+      "slug": "oath-energy-protein-summer-citrus",
+      "datePublished": "2026-12-10",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/oath-energy-protein-summer-citrus",
+      "trackedUrl": "https://energydrinkratings.com/drinks/oath-energy-protein-summer-citrus?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=oath-energy-protein-summer-citrus",
+      "imageFile": "images/oath-energy-protein-summer-citrus.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/oath-energy-protein-summer-citrus.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/cdc31778-481a-4184-9a71-c3b1b7e6217d-front-single-2026-12-10.jpg",
+      "whatsNew": "New brand on the site: Oath (4 flavors added in this update). 100 mg caffeine per 12 fl oz, zero sugar, 45 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "100 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 100,
+        "sugarG": 0,
+        "calories": 45,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Oath Energy + Protein Juicy Peach",
+      "brand": "Oath",
+      "slug": "oath-energy-protein-juicy-peach",
+      "datePublished": "2026-12-10",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/oath-energy-protein-juicy-peach",
+      "trackedUrl": "https://energydrinkratings.com/drinks/oath-energy-protein-juicy-peach?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=oath-energy-protein-juicy-peach",
+      "imageFile": "images/oath-energy-protein-juicy-peach.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/oath-energy-protein-juicy-peach.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/07ef8cc3-3aed-44e3-add0-922296fb4b72-front-single-2026-12-10.jpg",
+      "whatsNew": "New brand on the site: Oath (4 flavors added in this update). 100 mg caffeine per 12 fl oz, zero sugar, 45 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "100 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 100,
+        "sugarG": 0,
+        "calories": 45,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Oath Energy + Protein Wild Berry",
+      "brand": "Oath",
+      "slug": "oath-energy-protein-wild-berry",
+      "datePublished": "2026-12-10",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/oath-energy-protein-wild-berry",
+      "trackedUrl": "https://energydrinkratings.com/drinks/oath-energy-protein-wild-berry?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=oath-energy-protein-wild-berry",
+      "imageFile": "images/oath-energy-protein-wild-berry.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/oath-energy-protein-wild-berry.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/819f7a70-150a-428c-af0e-09c9d0b49295-front-single-2026-12-10.jpg",
+      "whatsNew": "New brand on the site: Oath (4 flavors added in this update). 100 mg caffeine per 12 fl oz, zero sugar, 50 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "100 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 100,
+        "sugarG": 0,
+        "calories": 50,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Optimum Nutrition Amino Energy Hydration Grape",
+      "brand": "Optimum Nutrition",
+      "slug": "optimum-nutrition-amino-energy-hydration-grape",
+      "datePublished": "2026-12-11",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/optimum-nutrition-amino-energy-hydration-grape",
+      "trackedUrl": "https://energydrinkratings.com/drinks/optimum-nutrition-amino-energy-hydration-grape?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=optimum-nutrition-amino-energy-hydration-grape",
+      "imageFile": "images/optimum-nutrition-amino-energy-hydration-grape.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/optimum-nutrition-amino-energy-hydration-grape.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/c87cd38b-eb1e-49c3-a382-a0ccd32217dd-front-single-2026-12-09.jpg",
+      "whatsNew": "New Optimum Nutrition flavor; the site now lists 4 Optimum Nutrition drinks. 100 mg caffeine per 12 fl oz, zero sugar, 5 calories, carbonated (label values). 2 ratings so far.",
+      "tags": [
+        "100 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 100,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 2
+    },
+    {
+      "name": "Feel Energy Strawberry Guava",
+      "brand": "Feel Energy",
+      "slug": "feel-energy-strawberry-guava",
+      "datePublished": "2026-12-09",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/feel-energy-strawberry-guava",
+      "trackedUrl": "https://energydrinkratings.com/drinks/feel-energy-strawberry-guava?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=feel-energy-strawberry-guava",
+      "imageFile": "images/feel-energy-strawberry-guava.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/feel-energy-strawberry-guava.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/aae8d3e1-ca49-4cbd-ab77-2e6a2d99cbd8-front-single-2026-12-09.jpg",
+      "whatsNew": "New brand on the site: Feel Energy (5 flavors added in this update). 140 mg caffeine per 12 fl oz, zero sugar, 0 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "140 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 140,
+        "sugarG": 0,
+        "calories": 0,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Feel Energy Dragonfruit Lime",
+      "brand": "Feel Energy",
+      "slug": "feel-energy-dragonfruit-lime",
+      "datePublished": "2026-12-09",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/feel-energy-dragonfruit-lime",
+      "trackedUrl": "https://energydrinkratings.com/drinks/feel-energy-dragonfruit-lime?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=feel-energy-dragonfruit-lime",
+      "imageFile": "images/feel-energy-dragonfruit-lime.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/feel-energy-dragonfruit-lime.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/c8ba6cb8-38f3-41bf-80e2-479bf0f71948-front-single-2026-12-09.jpg",
+      "whatsNew": "New brand on the site: Feel Energy (5 flavors added in this update). 140 mg caffeine per 12 fl oz, zero sugar, 0 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "140 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 140,
+        "sugarG": 0,
+        "calories": 0,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Feel Energy Raspberry Lemonade",
+      "brand": "Feel Energy",
+      "slug": "feel-energy-raspberry-lemonade",
+      "datePublished": "2026-12-09",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/feel-energy-raspberry-lemonade",
+      "trackedUrl": "https://energydrinkratings.com/drinks/feel-energy-raspberry-lemonade?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=feel-energy-raspberry-lemonade",
+      "imageFile": "images/feel-energy-raspberry-lemonade.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/feel-energy-raspberry-lemonade.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/1ddc823e-0a6d-4b24-a5fa-8f4d346c055f-front-single-2026-12-09.jpg",
+      "whatsNew": "New brand on the site: Feel Energy (5 flavors added in this update). 140 mg caffeine per 12 fl oz, zero sugar, 0 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "140 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 140,
+        "sugarG": 0,
+        "calories": 0,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Feel Energy Blackberry Pomegranate",
+      "brand": "Feel Energy",
+      "slug": "feel-energy-blackberry-pomegranate",
+      "datePublished": "2026-12-09",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/feel-energy-blackberry-pomegranate",
+      "trackedUrl": "https://energydrinkratings.com/drinks/feel-energy-blackberry-pomegranate?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=feel-energy-blackberry-pomegranate",
+      "imageFile": "images/feel-energy-blackberry-pomegranate.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/feel-energy-blackberry-pomegranate.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/8f0ff380-9475-4d01-a957-c550bdf28fc0-front-single-2026-12-09.jpg",
+      "whatsNew": "New brand on the site: Feel Energy (5 flavors added in this update). 140 mg caffeine per 12 fl oz, zero sugar, 0 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "140 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 140,
+        "sugarG": 0,
+        "calories": 0,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Feel Energy Mango Passionfruit",
+      "brand": "Feel Energy",
+      "slug": "feel-energy-mango-passionfruit",
+      "datePublished": "2026-12-09",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/feel-energy-mango-passionfruit",
+      "trackedUrl": "https://energydrinkratings.com/drinks/feel-energy-mango-passionfruit?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=feel-energy-mango-passionfruit",
+      "imageFile": "images/feel-energy-mango-passionfruit.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/feel-energy-mango-passionfruit.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/8d4abae5-e37a-43e8-94c7-105bb03af14d-front-single-2026-12-09.jpg",
+      "whatsNew": "New brand on the site: Feel Energy (5 flavors added in this update). 140 mg caffeine per 12 fl oz, zero sugar, 0 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "140 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 140,
+        "sugarG": 0,
+        "calories": 0,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Spindrift Lift Yuzu Citrus",
+      "brand": "Spindrift",
+      "slug": "spindrift-lift-yuzu-citrus",
+      "datePublished": "2026-12-09",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/spindrift-lift-yuzu-citrus",
+      "trackedUrl": "https://energydrinkratings.com/drinks/spindrift-lift-yuzu-citrus?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=spindrift-lift-yuzu-citrus",
+      "imageFile": "images/spindrift-lift-yuzu-citrus.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/spindrift-lift-yuzu-citrus.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/ccb9848a-310d-4b81-9187-df90547fd248-front-single-2026-12-09.jpg",
+      "whatsNew": "New brand on the site: Spindrift (5 flavors added in this update). 80 mg caffeine per 12 fl oz, 11 g sugar, 45 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "80 mg caffeine",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 80,
+        "sugarG": 11,
+        "calories": 45,
+        "servingSizeFlOz": 12,
+        "sugarFree": false,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Spindrift Lift Kiwi Pineapple",
+      "brand": "Spindrift",
+      "slug": "spindrift-lift-kiwi-pineapple",
+      "datePublished": "2026-12-09",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/spindrift-lift-kiwi-pineapple",
+      "trackedUrl": "https://energydrinkratings.com/drinks/spindrift-lift-kiwi-pineapple?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=spindrift-lift-kiwi-pineapple",
+      "imageFile": "images/spindrift-lift-kiwi-pineapple.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/spindrift-lift-kiwi-pineapple.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/87b6f00f-a4ca-49e4-81e4-99b8cfc22eec-front-single-2026-12-09.jpg",
+      "whatsNew": "New brand on the site: Spindrift (5 flavors added in this update). 80 mg caffeine per 12 fl oz, 10 g sugar, 48 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "80 mg caffeine",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 80,
+        "sugarG": 10,
+        "calories": 48,
+        "servingSizeFlOz": 12,
+        "sugarFree": false,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Spindrift Lift Cherry Pomegranate",
+      "brand": "Spindrift",
+      "slug": "spindrift-lift-cherry-pomegranate",
+      "datePublished": "2026-12-09",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/spindrift-lift-cherry-pomegranate",
+      "trackedUrl": "https://energydrinkratings.com/drinks/spindrift-lift-cherry-pomegranate?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=spindrift-lift-cherry-pomegranate",
+      "imageFile": "images/spindrift-lift-cherry-pomegranate.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/spindrift-lift-cherry-pomegranate.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/4e2f6378-1bbc-4ba3-a850-fc5c569e9474-front-single-2026-12-09.jpg",
+      "whatsNew": "New brand on the site: Spindrift (5 flavors added in this update). 80 mg caffeine per 12 fl oz, 13 g sugar, 63 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "80 mg caffeine",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 80,
+        "sugarG": 13,
+        "calories": 63,
+        "servingSizeFlOz": 12,
+        "sugarFree": false,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Spindrift Lift Mango Passion",
+      "brand": "Spindrift",
+      "slug": "spindrift-lift-mango-passion",
+      "datePublished": "2026-12-09",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/spindrift-lift-mango-passion",
+      "trackedUrl": "https://energydrinkratings.com/drinks/spindrift-lift-mango-passion?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=spindrift-lift-mango-passion",
+      "imageFile": "images/spindrift-lift-mango-passion.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/spindrift-lift-mango-passion.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/5224690c-c01f-41ce-9788-5033ed38392a-front-single-2026-12-09.jpg",
+      "whatsNew": "New brand on the site: Spindrift (5 flavors added in this update). 80 mg caffeine per 12 fl oz, 10 g sugar, 59 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "80 mg caffeine",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 80,
+        "sugarG": 10,
+        "calories": 59,
+        "servingSizeFlOz": 12,
+        "sugarFree": false,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Spindrift Lift Lemon Ice",
+      "brand": "Spindrift",
+      "slug": "spindrift-lift-lemon-ice",
+      "datePublished": "2026-12-09",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/spindrift-lift-lemon-ice",
+      "trackedUrl": "https://energydrinkratings.com/drinks/spindrift-lift-lemon-ice?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=spindrift-lift-lemon-ice",
+      "imageFile": "images/spindrift-lift-lemon-ice.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/spindrift-lift-lemon-ice.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/0b8fb45a-37cd-4c5d-8160-eff03997f724-front-single-2026-12-09.jpg",
+      "whatsNew": "New brand on the site: Spindrift (5 flavors added in this update). 80 mg caffeine per 12 fl oz, 10 g sugar, 45 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "80 mg caffeine",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 80,
+        "sugarG": 10,
+        "calories": 45,
+        "servingSizeFlOz": 12,
+        "sugarFree": false,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "C4 Energy Cereal Minis Jacked Apple Crunch",
+      "brand": "Cellucor",
+      "slug": "c4-energy-cereal-minis-jacked-apple-crunch",
+      "datePublished": "2026-12-11",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/c4-energy-cereal-minis-jacked-apple-crunch",
+      "trackedUrl": "https://energydrinkratings.com/drinks/c4-energy-cereal-minis-jacked-apple-crunch?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=c4-energy-cereal-minis-jacked-apple-crunch",
+      "imageFile": "images/c4-energy-cereal-minis-jacked-apple-crunch.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/c4-energy-cereal-minis-jacked-apple-crunch.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/a84b1a45-7d23-47ee-98b2-cff40acd7ac4-front-2026-12-08.jpg",
+      "whatsNew": "New Cellucor flavor; the site now lists 60 Cellucor drinks. 100 mg caffeine per 8.4 fl oz, zero sugar, 0 calories, carbonated (label values). 1 rating so far.",
+      "tags": [
+        "100 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 100,
+        "sugarG": 0,
+        "calories": 0,
+        "servingSizeFlOz": 8.4,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 1
+    },
+    {
+      "name": "XL Energy Drink After",
+      "brand": "XL Energy",
+      "slug": "xl-energy-drink-after",
+      "datePublished": "2026-12-08",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/xl-energy-drink-after",
+      "trackedUrl": "https://energydrinkratings.com/drinks/xl-energy-drink-after?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=xl-energy-drink-after",
+      "imageFile": "images/xl-energy-drink-after.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/xl-energy-drink-after.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/d6dfc395-7fc4-4feb-b9fb-6facf66f6bbb-front-2026-12-08.jpg",
+      "whatsNew": "New brand on the site: XL Energy (3 flavors added in this update). 80 mg caffeine per 8.4 fl oz, 27 g sugar, 120 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "80 mg caffeine",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 80,
+        "sugarG": 27,
+        "calories": 120,
+        "servingSizeFlOz": 8.4,
+        "sugarFree": false,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "XL Energy Drink Sugar Free",
+      "brand": "XL Energy",
+      "slug": "xl-energy-drink-sugar-free",
+      "datePublished": "2026-12-10",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/xl-energy-drink-sugar-free",
+      "trackedUrl": "https://energydrinkratings.com/drinks/xl-energy-drink-sugar-free?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=xl-energy-drink-sugar-free",
+      "imageFile": "images/xl-energy-drink-sugar-free.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/xl-energy-drink-sugar-free.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/c7a547e4-d840-469d-9e6c-e42d814137b2-front-2026-12-08.jpg",
+      "whatsNew": "New brand on the site: XL Energy (3 flavors added in this update). 80 mg caffeine per 8.4 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "80 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 80,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 8.4,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Liquid Death Watermelon Candy",
+      "brand": "Liquid Death",
+      "slug": "liquid-death-watermelon-candy",
+      "datePublished": "2026-12-09",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/liquid-death-watermelon-candy",
+      "trackedUrl": "https://energydrinkratings.com/drinks/liquid-death-watermelon-candy?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=liquid-death-watermelon-candy",
+      "imageFile": "images/liquid-death-watermelon-candy.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/liquid-death-watermelon-candy.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/20e37b68-d173-4b74-88df-a175542a95e7-front-single-2026-12-09.jpg",
+      "whatsNew": "New Liquid Death flavor; the site now lists 7 Liquid Death drinks. 100 mg caffeine per 12 fl oz, zero sugar, 5 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "100 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 100,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Insanity Liquid Shock Off Your Rocket",
+      "brand": "Insanity",
+      "slug": "insanity-liquid-shock-off-your-rocket",
+      "datePublished": "2026-12-08",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/insanity-liquid-shock-off-your-rocket",
+      "trackedUrl": "https://energydrinkratings.com/drinks/insanity-liquid-shock-off-your-rocket?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=insanity-liquid-shock-off-your-rocket",
+      "imageFile": "images/insanity-liquid-shock-off-your-rocket.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/insanity-liquid-shock-off-your-rocket.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/f3142b7a-f08b-48cf-bad1-bbdbd81be588-front-2026-12-08.jpg",
+      "whatsNew": "New brand on the site: Insanity (4 flavors added in this update). 300 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "300 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 300,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Insanity Liquid Shock Nuclear Sherbet",
+      "brand": "Insanity",
+      "slug": "insanity-liquid-shock-nuclear-sherbet",
+      "datePublished": "2026-12-08",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/insanity-liquid-shock-nuclear-sherbet",
+      "trackedUrl": "https://energydrinkratings.com/drinks/insanity-liquid-shock-nuclear-sherbet?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=insanity-liquid-shock-nuclear-sherbet",
+      "imageFile": "images/insanity-liquid-shock-nuclear-sherbet.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/insanity-liquid-shock-nuclear-sherbet.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/21efee64-c682-4c8d-a8ee-eebbaed65021-front-2026-12-08.jpg",
+      "whatsNew": "New brand on the site: Insanity (4 flavors added in this update). 300 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "300 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 300,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Insanity Liquid Shock Radioactive Sour Apple",
+      "brand": "Insanity",
+      "slug": "insanity-liquid-shock-radioactive-sour-apple",
+      "datePublished": "2026-12-08",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/insanity-liquid-shock-radioactive-sour-apple",
+      "trackedUrl": "https://energydrinkratings.com/drinks/insanity-liquid-shock-radioactive-sour-apple?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=insanity-liquid-shock-radioactive-sour-apple",
+      "imageFile": "images/insanity-liquid-shock-radioactive-sour-apple.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/insanity-liquid-shock-radioactive-sour-apple.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/0d0051f9-ef97-4f83-9ef5-d2513e0224ee-front-2026-12-08.jpg",
+      "whatsNew": "New brand on the site: Insanity (4 flavors added in this update). 300 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "300 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 300,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Insanity Liquid Shock Sourmelon Panic",
+      "brand": "Insanity",
+      "slug": "insanity-liquid-shock-sourmelon-panic",
+      "datePublished": "2026-12-08",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/insanity-liquid-shock-sourmelon-panic",
+      "trackedUrl": "https://energydrinkratings.com/drinks/insanity-liquid-shock-sourmelon-panic?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=insanity-liquid-shock-sourmelon-panic",
+      "imageFile": "images/insanity-liquid-shock-sourmelon-panic.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/insanity-liquid-shock-sourmelon-panic.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/f5641ff9-368d-4201-9f0d-8b4f87c735d4-front-2026-12-08.jpg",
+      "whatsNew": "New brand on the site: Insanity (4 flavors added in this update). 300 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "300 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 300,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Celsius Sparkling Cranberry Apple",
+      "brand": "Celsius",
+      "slug": "celsius-sparkling-cranberry-apple",
+      "datePublished": "2026-12-07",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/celsius-sparkling-cranberry-apple",
+      "trackedUrl": "https://energydrinkratings.com/drinks/celsius-sparkling-cranberry-apple?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=celsius-sparkling-cranberry-apple",
+      "imageFile": "images/celsius-sparkling-cranberry-apple.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/celsius-sparkling-cranberry-apple.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/9e428546-4abe-46d2-9b8c-04823c83f302-front-2026-12-06.jpg",
+      "whatsNew": "New Celsius flavor; the site now lists 56 Celsius drinks. 200 mg caffeine per 12 fl oz, zero sugar, 15 calories, carbonated (label values). 1 rating so far.",
+      "tags": [
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 15,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 1
+    },
+    {
+      "name": "X Shock Riot Punch",
+      "brand": "xshocklabs",
+      "slug": "x-shock-riot-punch",
+      "datePublished": "2026-12-06",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/x-shock-riot-punch",
+      "trackedUrl": "https://energydrinkratings.com/drinks/x-shock-riot-punch?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=x-shock-riot-punch",
+      "imageFile": "images/x-shock-riot-punch.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/x-shock-riot-punch.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/13cf2829-2ec6-45a5-9840-f57cf689ecd3-front-2026-12-06.jpg",
+      "whatsNew": "New brand on the site: xshocklabs (6 flavors added in this update). 300 mg caffeine per 12 fl oz, zero sugar, 12 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "300 mg caffeine",
+        "zero sugar"
+      ],
+      "facts": {
+        "caffeineMg": 300,
+        "sugarG": 0,
+        "calories": 12,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Ekko Blue Raz",
+      "brand": "Ekkovision",
+      "slug": "ekko-blue-raz",
+      "datePublished": "2026-12-06",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/ekko-blue-raz",
+      "trackedUrl": "https://energydrinkratings.com/drinks/ekko-blue-raz?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=ekko-blue-raz",
+      "imageFile": "images/ekko-blue-raz.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/ekko-blue-raz.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/submitted/99bd20b2-2a2f-404d-b61d-0e2695f06070.jpg",
+      "whatsNew": "New Ekkovision flavor; the site now lists 5 Ekkovision drinks. 0 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "0 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 0,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "X Shock Rebel Berry",
+      "brand": "xshocklabs",
+      "slug": "x-shock-rebel-berry",
+      "datePublished": "2026-12-06",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/x-shock-rebel-berry",
+      "trackedUrl": "https://energydrinkratings.com/drinks/x-shock-rebel-berry?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=x-shock-rebel-berry",
+      "imageFile": "images/x-shock-rebel-berry.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/x-shock-rebel-berry.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/f5f4c7a5-b1c1-44f8-bc04-01a3ce6c3953-front-2026-12-06.jpg",
+      "whatsNew": "New brand on the site: xshocklabs (6 flavors added in this update). 300 mg caffeine per 12 fl oz, zero sugar, 12 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "300 mg caffeine",
+        "zero sugar"
+      ],
+      "facts": {
+        "caffeineMg": 300,
+        "sugarG": 0,
+        "calories": 12,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "X Shock Cherry Bomb",
+      "brand": "xshocklabs",
+      "slug": "x-shock-cherry-bomb",
+      "datePublished": "2026-12-06",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/x-shock-cherry-bomb",
+      "trackedUrl": "https://energydrinkratings.com/drinks/x-shock-cherry-bomb?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=x-shock-cherry-bomb",
+      "imageFile": "images/x-shock-cherry-bomb.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/x-shock-cherry-bomb.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/30f9dae3-cb62-46b6-b8e3-8cefaed82556-front-2026-12-06.jpg",
+      "whatsNew": "New brand on the site: xshocklabs (6 flavors added in this update). 300 mg caffeine per 12 fl oz, zero sugar, 12 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "300 mg caffeine",
+        "zero sugar"
+      ],
+      "facts": {
+        "caffeineMg": 300,
+        "sugarG": 0,
+        "calories": 12,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "X Shock Violet Reign",
+      "brand": "xshocklabs",
+      "slug": "x-shock-violet-reign",
+      "datePublished": "2026-12-06",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/x-shock-violet-reign",
+      "trackedUrl": "https://energydrinkratings.com/drinks/x-shock-violet-reign?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=x-shock-violet-reign",
+      "imageFile": "images/x-shock-violet-reign.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/x-shock-violet-reign.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/0e3d1804-b14c-4184-a5c4-faa8ae4c4630-front-2026-12-06.jpg",
+      "whatsNew": "New brand on the site: xshocklabs (6 flavors added in this update). 300 mg caffeine per 12 fl oz, zero sugar, 12 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "300 mg caffeine",
+        "zero sugar"
+      ],
+      "facts": {
+        "caffeineMg": 300,
+        "sugarG": 0,
+        "calories": 12,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "X Shock Twisted Creamsicle",
+      "brand": "xshocklabs",
+      "slug": "x-shock-twisted-creamsicle",
+      "datePublished": "2026-12-06",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/x-shock-twisted-creamsicle",
+      "trackedUrl": "https://energydrinkratings.com/drinks/x-shock-twisted-creamsicle?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=x-shock-twisted-creamsicle",
+      "imageFile": "images/x-shock-twisted-creamsicle.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/x-shock-twisted-creamsicle.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/685d18fb-e203-461e-afec-35a3b0b32736-front-2026-12-06.jpg",
+      "whatsNew": "New brand on the site: xshocklabs (6 flavors added in this update). 300 mg caffeine per 12 fl oz, zero sugar, 12 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "300 mg caffeine",
+        "zero sugar"
+      ],
+      "facts": {
+        "caffeineMg": 300,
+        "sugarG": 0,
+        "calories": 12,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "X Shock Sour Society",
+      "brand": "xshocklabs",
+      "slug": "x-shock-sour-society",
+      "datePublished": "2026-12-06",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/x-shock-sour-society",
+      "trackedUrl": "https://energydrinkratings.com/drinks/x-shock-sour-society?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=x-shock-sour-society",
+      "imageFile": "images/x-shock-sour-society.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/x-shock-sour-society.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/26fa9ca0-6d8a-4f5f-90f6-da3f112b7411-front-2026-12-06.jpg",
+      "whatsNew": "New brand on the site: xshocklabs (6 flavors added in this update). 300 mg caffeine per 12 fl oz, zero sugar, 12 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "300 mg caffeine",
+        "zero sugar"
+      ],
+      "facts": {
+        "caffeineMg": 300,
+        "sugarG": 0,
+        "calories": 12,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Camo Energy Edge Tropical Surge",
+      "brand": "Camo Energy",
+      "slug": "camo-energy-edge-tropical-surge",
+      "datePublished": "2026-12-06",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/camo-energy-edge-tropical-surge",
+      "trackedUrl": "https://energydrinkratings.com/drinks/camo-energy-edge-tropical-surge?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=camo-energy-edge-tropical-surge",
+      "imageFile": "images/camo-energy-edge-tropical-surge.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/camo-energy-edge-tropical-surge.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/d718e407-f2a7-4934-a4a7-73d502560081-front-2026-12-06.jpg",
+      "whatsNew": "New brand on the site: Camo Energy (5 flavors added in this update). 200 mg caffeine per 16 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Camo Energy Edge Gummy Razz",
+      "brand": "Camo Energy",
+      "slug": "camo-energy-edge-gummy-razz",
+      "datePublished": "2026-12-06",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/camo-energy-edge-gummy-razz",
+      "trackedUrl": "https://energydrinkratings.com/drinks/camo-energy-edge-gummy-razz?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=camo-energy-edge-gummy-razz",
+      "imageFile": "images/camo-energy-edge-gummy-razz.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/camo-energy-edge-gummy-razz.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/2e3288ab-a626-4674-848d-ffb60559fef4-front-2026-12-06.jpg",
+      "whatsNew": "New brand on the site: Camo Energy (5 flavors added in this update). 200 mg caffeine per 16 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Camo Energy Edge Cherry Bomb",
+      "brand": "Camo Energy",
+      "slug": "camo-energy-edge-cherry-bomb",
+      "datePublished": "2026-12-06",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/camo-energy-edge-cherry-bomb",
+      "trackedUrl": "https://energydrinkratings.com/drinks/camo-energy-edge-cherry-bomb?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=camo-energy-edge-cherry-bomb",
+      "imageFile": "images/camo-energy-edge-cherry-bomb.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/camo-energy-edge-cherry-bomb.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/84565bfd-c758-466d-8008-c1d0d7bd6429-pack12-2026-12-06.jpg",
+      "whatsNew": "New brand on the site: Camo Energy (5 flavors added in this update). 200 mg caffeine per 16 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Camo Energy Glow Strawberry Shortcake",
+      "brand": "Camo Energy",
+      "slug": "camo-energy-glow-strawberry-shortcake",
+      "datePublished": "2026-12-06",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/camo-energy-glow-strawberry-shortcake",
+      "trackedUrl": "https://energydrinkratings.com/drinks/camo-energy-glow-strawberry-shortcake?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=camo-energy-glow-strawberry-shortcake",
+      "imageFile": "images/camo-energy-glow-strawberry-shortcake.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/camo-energy-glow-strawberry-shortcake.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/c41bee03-9192-4fdb-9a70-bee27788c4fc-front-2026-12-06.jpg",
+      "whatsNew": "New brand on the site: Camo Energy (5 flavors added in this update). 200 mg caffeine per 12 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Camo Energy Glow Black Cherry",
+      "brand": "Camo Energy",
+      "slug": "camo-energy-glow-black-cherry",
+      "datePublished": "2026-12-06",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/camo-energy-glow-black-cherry",
+      "trackedUrl": "https://energydrinkratings.com/drinks/camo-energy-glow-black-cherry?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=camo-energy-glow-black-cherry",
+      "imageFile": "images/camo-energy-glow-black-cherry.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/camo-energy-glow-black-cherry.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/a0e3e747-c7af-4c45-879c-3d02ff9ced6d-front-2026-12-06.jpg",
+      "whatsNew": "New brand on the site: Camo Energy (5 flavors added in this update). 200 mg caffeine per 12 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Echelon Cherry Lime Landmine",
+      "brand": "ECHELON",
+      "slug": "echelon-cherry-lime-landmine",
+      "datePublished": "2026-12-06",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/echelon-cherry-lime-landmine",
+      "trackedUrl": "https://energydrinkratings.com/drinks/echelon-cherry-lime-landmine?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=echelon-cherry-lime-landmine",
+      "imageFile": "images/echelon-cherry-lime-landmine.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/echelon-cherry-lime-landmine.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/submitted/31ad2ff2-47ca-458a-b6c2-5a36954741d9.jpg",
+      "whatsNew": "New ECHELON flavor; the site now lists 11 ECHELON drinks. 100 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "100 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 100,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Limon Vibe",
+      "brand": "Celsius",
+      "slug": "limon-vibe",
+      "datePublished": "2026-12-09",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/limon-vibe",
+      "trackedUrl": "https://energydrinkratings.com/drinks/limon-vibe?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=limon-vibe",
+      "imageFile": "images/limon-vibe.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/limon-vibe.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/0f36672d-60fd-40d8-9cba-a5db9627d9aa-front-single-2026-12-09.jpg",
+      "whatsNew": "New Celsius flavor; the site now lists 56 Celsius drinks. 200 mg caffeine per 12 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Kill Cliff Killer Cliffsicle",
+      "brand": "Kill Cliff",
+      "slug": "kill-cliff-killer-cliffsicle",
+      "datePublished": "2026-12-09",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/kill-cliff-killer-cliffsicle",
+      "trackedUrl": "https://energydrinkratings.com/drinks/kill-cliff-killer-cliffsicle?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=kill-cliff-killer-cliffsicle",
+      "imageFile": "images/kill-cliff-killer-cliffsicle.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/kill-cliff-killer-cliffsicle.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/submitted/8d6d84bd-1c18-490c-bf76-be7160087fcf.jpg",
+      "whatsNew": "New Kill Cliff flavor; the site now lists 6 Kill Cliff drinks. 120 mg caffeine per 12 fl oz, zero sugar, 0 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "120 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 120,
+        "sugarG": 0,
+        "calories": 0,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Kill Cliff Smashing Citrus",
+      "brand": "Kill Cliff",
+      "slug": "kill-cliff-smashing-citrus",
+      "datePublished": "2026-12-09",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/kill-cliff-smashing-citrus",
+      "trackedUrl": "https://energydrinkratings.com/drinks/kill-cliff-smashing-citrus?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=kill-cliff-smashing-citrus",
+      "imageFile": "images/kill-cliff-smashing-citrus.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/kill-cliff-smashing-citrus.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/submitted/860dd809-3155-4375-9908-d16ffa3fe594.jpg",
+      "whatsNew": "New Kill Cliff flavor; the site now lists 6 Kill Cliff drinks. 150 mg caffeine per 12 fl oz, zero sugar, 25 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "150 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 0,
+        "calories": 25,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Kill Cliff Berry Legit Lemonade",
+      "brand": "Kill Cliff",
+      "slug": "kill-cliff-berry-legit-lemonade",
+      "datePublished": "2026-12-07",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/kill-cliff-berry-legit-lemonade",
+      "trackedUrl": "https://energydrinkratings.com/drinks/kill-cliff-berry-legit-lemonade?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=kill-cliff-berry-legit-lemonade",
+      "imageFile": "images/kill-cliff-berry-legit-lemonade.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/kill-cliff-berry-legit-lemonade.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/submitted/19179b6d-9f6b-404e-9f00-29ff84cee6c8.jpg",
+      "whatsNew": "New Kill Cliff flavor; the site now lists 6 Kill Cliff drinks. 25 mg caffeine per 12 fl oz, zero sugar, 20 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "25 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 25,
+        "sugarG": 0,
+        "calories": 20,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "XL Energy Drink Classic",
+      "brand": "XL Energy",
+      "slug": "xl-energy-drink-classic",
+      "datePublished": "2026-12-08",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/xl-energy-drink-classic",
+      "trackedUrl": "https://energydrinkratings.com/drinks/xl-energy-drink-classic?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=xl-energy-drink-classic",
+      "imageFile": "images/xl-energy-drink-classic.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/xl-energy-drink-classic.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/submitted/0dae886f-a51c-413a-a9e2-a7f11c77505c.jpg",
+      "whatsNew": "New brand on the site: XL Energy (3 flavors added in this update). 80 mg caffeine per 8.4 fl oz, 27 g sugar, 120 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "80 mg caffeine",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 80,
+        "sugarG": 27,
+        "calories": 120,
+        "servingSizeFlOz": 8.4,
+        "sugarFree": false,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Gorilla Mind Fruit Punch",
+      "brand": "Gorilla Mind",
+      "slug": "gorilla-mind-fruit-punch",
+      "datePublished": "2026-12-09",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/gorilla-mind-fruit-punch",
+      "trackedUrl": "https://energydrinkratings.com/drinks/gorilla-mind-fruit-punch?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=gorilla-mind-fruit-punch",
+      "imageFile": "images/gorilla-mind-fruit-punch.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/gorilla-mind-fruit-punch.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/2d5a68ac-de2e-42fe-9fa1-589a29ccf6a4-single-can-2026-09-30.jpg",
+      "whatsNew": "New Gorilla Mind flavor; the site now lists 22 Gorilla Mind drinks. 200 mg caffeine per 16 fl oz, zero sugar, 15 calories, carbonated (label values). 1 rating so far.",
+      "tags": [
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 15,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 1
+    },
+    {
+      "name": "Gorilla Mind Rocket Frost",
+      "brand": "Gorilla Mind",
+      "slug": "gorilla-mind-rocket-frost",
+      "datePublished": "2026-12-11",
+      "liveDetectedOn": "2026-12-13",
+      "pageUrl": "https://energydrinkratings.com/drinks/gorilla-mind-rocket-frost",
+      "trackedUrl": "https://energydrinkratings.com/drinks/gorilla-mind-rocket-frost?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-13&utm_content=gorilla-mind-rocket-frost",
+      "imageFile": "images/gorilla-mind-rocket-frost.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/gorilla-mind-rocket-frost.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/9e63b0c9-daa1-48b5-a2d6-9f45799f1e55-front-single-2026-12-09.jpg",
+      "whatsNew": "New Gorilla Mind flavor; the site now lists 22 Gorilla Mind drinks. 200 mg caffeine per 16 fl oz, zero sugar, 10 calories, carbonated (label values). 5 ratings so far.",
+      "tags": [
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 5
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+ "status": "DRAFTS",
+ "batch": {
+  "runDate": "2026-11-22",
+  "weekLabel": "Nov 15 to Nov 22",
+  "generatedAt": "2026-11-23T01:59:50.655Z",
+  "count": 27,
+  "status": "new-drinks",
+  "sourceCommit": "3c0a0758f069b5e1f6f5df24434c61e8f975a6f9",
+  "committedAt": "2026-11-22T21:00:01-05:00",
+  "arrivedLate": true,
+  "dateBasis": "datePublished = day the drink went live on EDR (approximate to the day; Nov 16-21 for this batch); liveDetectedOn = 2026-11-22 for all"
+ },
+ "utmCampaign": "edr_catalog_additions_2026_11_22",
+ "createdAt": "2026-11-29T07:25:00-05:00",
+ "themes": [
+  {
+   "theme": "01-cefi-tactical",
+   "graphics": {
+    "pinterest": "graphics/01-cefi-tactical-pinterest-1000x1500.jpg",
+    "square": "graphics/01-cefi-tactical-square-1000.jpg"
+   },
+   "link": "https://energydrinkratings.com/brands/cefi",
+   "utm": {
+    "facebook": "https://energydrinkratings.com/brands/cefi?utm_source=facebook&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=01-cefi-tactical",
+    "threads": "https://energydrinkratings.com/brands/cefi?utm_source=threads&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=01-cefi-tactical",
+    "pinterest": "https://energydrinkratings.com/brands/cefi?utm_source=pinterest&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=01-cefi-tactical"
+   },
+   "facebook": "CEFI Tactical Energy is now on Energy Drink Ratings, with 3 flavors added to the catalog:\n\u2022 Double Stack Watermelon\n\u2022 Phantom Grape\n\u2022 Safe House Cream Orange\n\nLabel values, same for all three: 160 mg caffeine per 12 fl oz can, 0 g sugar, 0 calories. The label lists natural caffeine from green coffee bean extract.\n\nNone of them has a rating yet. Tried one? Your rating will be the first.\n\nWatermelon, Grape or Cream Orange: which would you open first?",
+   "facebookFirstComment": "https://energydrinkratings.com/brands/cefi?utm_source=facebook&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=01-cefi-tactical",
+   "facebookNote": "URL is not in the caption. Attach the square graphic as a photo, then paste the link as the first comment.",
+   "threads": "New on EDR: CEFI Tactical Energy, 3 flavors.\n\nDouble Stack Watermelon, Phantom Grape and Safe House Cream Orange all list 160 mg caffeine, 0 g sugar and 0 calories per 12 fl oz can.\n\nNobody has rated them yet. Which one gets your first rating?\n\nhttps://energydrinkratings.com/brands/cefi?utm_source=threads&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=01-cefi-tactical\n\nFor adults.",
+   "threadsChars": 412,
+   "pinterest": {
+    "title": "CEFI Tactical Energy flavors: caffeine and sugar for all 3",
+    "description": "CEFI Tactical Energy is now on Energy Drink Ratings with 3 flavors: Double Stack Watermelon, Phantom Grape and Safe House Cream Orange. Label values per 12 fl oz can: 160 mg caffeine, 0 g sugar and 0 calories for each. See all three flavors and add the first rating.",
+    "alt": "Three black CEFI Tactical Energy cans standing on a dark counter in purple and orange light: pink Double Stack Watermelon, purple Phantom Grape and orange Safe House Cream Orange, under the headline 'New on EDR: CEFI Tactical Energy. 3 flavors. Which would you rate first?'",
+    "board": "Energy Drinks",
+    "link": "https://energydrinkratings.com/brands/cefi?utm_source=pinterest&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=01-cefi-tactical"
+   },
+   "cansOnGraphic": [
+    {
+     "slug": "cefi-tactical-energy-double-stack-watermelon",
+     "name": "CEFI Tactical Energy Double Stack Watermelon",
+     "pageUrl": "https://energydrinkratings.com/drinks/cefi-tactical-energy-double-stack-watermelon",
+     "caffeineMg": 160,
+     "sugarG": 0,
+     "calories": 0,
+     "servingFlOz": 12,
+     "datePublished": "2026-11-21",
+     "liveDetectedOn": "2026-11-22",
+     "imageSource": "CEFI brand product image (cefitacticalenergy.com, files/6.png, front can); same label art as manifest image images/cefi-tactical-energy-double-stack-watermelon.jpg @ 3c0a075, which clips the can's left edge"
+    },
+    {
+     "slug": "cefi-tactical-energy-phantom-grape",
+     "name": "CEFI Tactical Energy Phantom Grape",
+     "pageUrl": "https://energydrinkratings.com/drinks/cefi-tactical-energy-phantom-grape",
+     "caffeineMg": 160,
+     "sugarG": 0,
+     "calories": 0,
+     "servingFlOz": 12,
+     "datePublished": "2026-11-21",
+     "liveDetectedOn": "2026-11-22",
+     "imageSource": "CEFI brand product image (cefitacticalenergy.com, files/4_b60633e8-....png, front can); manifest image @ 3c0a075 clips the left edge"
+    },
+    {
+     "slug": "cefi-tactical-energy-safe-house-cream-orange",
+     "name": "CEFI Tactical Energy Safe House Cream Orange",
+     "pageUrl": "https://energydrinkratings.com/drinks/cefi-tactical-energy-safe-house-cream-orange",
+     "caffeineMg": 160,
+     "sugarG": 0,
+     "calories": 0,
+     "servingFlOz": 12,
+     "datePublished": "2026-11-21",
+     "liveDetectedOn": "2026-11-22",
+     "imageSource": "CEFI brand product image (cefitacticalenergy.com, files/5.png, front can); manifest image @ 3c0a075 clips the left edge"
+    }
+   ],
+   "captionOnly": []
+  },
+  {
+   "theme": "02-kill-cliff",
+   "graphics": {
+    "pinterest": "graphics/02-kill-cliff-pinterest-1000x1500.jpg",
+    "square": "graphics/02-kill-cliff-square-1000.jpg"
+   },
+   "link": "https://energydrinkratings.com/brands/kill-cliff",
+   "utm": {
+    "facebook": "https://energydrinkratings.com/brands/kill-cliff?utm_source=facebook&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=02-kill-cliff",
+    "threads": "https://energydrinkratings.com/brands/kill-cliff?utm_source=threads&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=02-kill-cliff",
+    "pinterest": "https://energydrinkratings.com/brands/kill-cliff?utm_source=pinterest&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=02-kill-cliff"
+   },
+   "facebook": "Two Kill Cliff Energy flavors are now on Energy Drink Ratings: Cherry Lime Grenade and Spicy Pineapple.\n\nLabel values, same for both: 150 mg caffeine per 12 fl oz can, 0 g sugar, 10 calories.\n\nNeither one has a rating yet, so the first ratings are still up for grabs.\n\nCherry Lime Grenade or Spicy Pineapple: which one are you picking?",
+   "facebookFirstComment": "https://energydrinkratings.com/brands/kill-cliff?utm_source=facebook&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=02-kill-cliff",
+   "facebookNote": "URL is not in the caption. Attach the square graphic as a photo, then paste the link as the first comment.",
+   "threads": "2 Kill Cliff Energy flavors are now on EDR: Cherry Lime Grenade and Spicy Pineapple.\n\nLabel says 150 mg caffeine, 0 g sugar and 10 calories per 12 fl oz can for both.\n\nNo ratings yet. Which would you pick?\n\nhttps://energydrinkratings.com/brands/kill-cliff?utm_source=threads&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=02-kill-cliff\n\nFor adults.",
+   "threadsChars": 377,
+   "pinterest": {
+    "title": "Kill Cliff Energy: Cherry Lime Grenade vs Spicy Pineapple (150 mg)",
+    "description": "Two Kill Cliff Energy flavors are now on Energy Drink Ratings: Cherry Lime Grenade and Spicy Pineapple. Label values per 12 fl oz can: 150 mg caffeine, 0 g sugar and 10 calories for both. Compare them and add the first rating.",
+    "alt": "Two Kill Cliff Energy cans standing on a dark counter in red and amber light: black and red Cherry Lime Grenade and yellow and black Spicy Pineapple, under the headline 'Cherry Lime Grenade or Spicy Pineapple?'",
+    "board": "Energy Drinks",
+    "link": "https://energydrinkratings.com/brands/kill-cliff?utm_source=pinterest&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=02-kill-cliff"
+   },
+   "cansOnGraphic": [
+    {
+     "slug": "kill-cliff-cherry-lime-grenade",
+     "name": "Kill Cliff Cherry Lime Grenade",
+     "pageUrl": "https://energydrinkratings.com/drinks/kill-cliff-cherry-lime-grenade",
+     "caffeineMg": 150,
+     "sugarG": 0,
+     "calories": 10,
+     "servingFlOz": 12,
+     "datePublished": "2026-11-21",
+     "liveDetectedOn": "2026-11-22",
+     "imageSource": "EDR curated image (full-resolution original of manifest image images/kill-cliff-cherry-lime-grenade.jpg @ 3c0a075: energydrinkratings.com/images/curated/b116b490-...-front-single-2026-11-21.jpg)"
+    },
+    {
+     "slug": "kill-cliff-spicy-pineapple",
+     "name": "Kill Cliff Spicy Pineapple",
+     "pageUrl": "https://energydrinkratings.com/drinks/kill-cliff-spicy-pineapple",
+     "caffeineMg": 150,
+     "sugarG": 0,
+     "calories": 10,
+     "servingFlOz": 12,
+     "datePublished": "2026-11-21",
+     "liveDetectedOn": "2026-11-22",
+     "imageSource": "Kill Cliff brand product image (killcliff.com product \"Joe Rogan's Spicy Pineapple\", files/kill-cliff-energy-joe-rogans-spicy-pineapple-3339419.jpg); manifest image @ 3c0a075 cuts off the bottom of the base and has a grey floor shadow"
+    }
+   ],
+   "captionOnly": []
+  }
+ ],
+ "notes": "Catalog additions, not launches. Facts are label values from EnergyDrinkRatings, checked live on each drink page Nov 29. Nothing posted or scheduled."
+}

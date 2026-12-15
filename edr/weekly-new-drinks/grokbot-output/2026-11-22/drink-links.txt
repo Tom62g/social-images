@@ -1,0 +1,47 @@
+Checked 2026-11-29 ~7:15 AM ET (HTTP status; caffeine/sugar/size/calories on page vs manifest; rating state)
+Featured drinks:
+https://energydrinkratings.com/drinks/cefi-tactical-energy-double-stack-watermelon  200  matches manifest  no ratings yet  listed on /new
+https://energydrinkratings.com/drinks/cefi-tactical-energy-phantom-grape  200  matches manifest  no ratings yet  listed on /new
+https://energydrinkratings.com/drinks/cefi-tactical-energy-safe-house-cream-orange  200  matches manifest  no ratings yet  listed on /new
+https://energydrinkratings.com/drinks/kill-cliff-cherry-lime-grenade  200  matches manifest  no ratings yet  listed on /new
+https://energydrinkratings.com/drinks/kill-cliff-spicy-pineapple  200  matches manifest  no ratings yet  listed on /new
+
+Collection links:
+https://energydrinkratings.com/brands/cefi  200
+https://energydrinkratings.com/brands/kill-cliff  200
+https://energydrinkratings.com/new  200
+https://energydrinkratings.com/brands/cefi?utm_source=facebook&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=01-cefi-tactical  200
+https://energydrinkratings.com/brands/kill-cliff?utm_source=facebook&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=02-kill-cliff  200
+https://energydrinkratings.com/brands/cefi?utm_source=threads&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=01-cefi-tactical  200
+https://energydrinkratings.com/brands/kill-cliff?utm_source=threads&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=02-kill-cliff  200
+https://energydrinkratings.com/brands/cefi?utm_source=pinterest&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=01-cefi-tactical  200
+https://energydrinkratings.com/brands/kill-cliff?utm_source=pinterest&utm_medium=social&utm_campaign=edr_catalog_additions_2026_11_22&utm_content=02-kill-cliff  200
+
+All 27 batch drink pages (status; facts vs manifest):
+https://energydrinkratings.com/drinks/kill-cliff-cherry-lime-grenade  200  matches manifest
+https://energydrinkratings.com/drinks/bulkhead-energy-libertycall  200  matches manifest
+https://energydrinkratings.com/drinks/bulkhead-energy-reveille  200  matches manifest
+https://energydrinkratings.com/drinks/bulkhead-energy-shellback  200  matches manifest
+https://energydrinkratings.com/drinks/bulkhead-energy-sierra-lima  200  matches manifest
+https://energydrinkratings.com/drinks/bulkhead-energy-bravo-yuzu  200  matches manifest
+https://energydrinkratings.com/drinks/bulkhead-energy-not-in-regs  200  matches manifest
+https://energydrinkratings.com/drinks/bulkhead-energy-pink-mist  200  matches manifest
+https://energydrinkratings.com/drinks/bulkhead-energy-rah-berry  200  matches manifest
+https://energydrinkratings.com/drinks/cefi-tactical-energy-phantom-grape  200  matches manifest
+https://energydrinkratings.com/drinks/cefi-tactical-energy-double-stack-watermelon  200  matches manifest
+https://energydrinkratings.com/drinks/cefi-tactical-energy-safe-house-cream-orange  200  matches manifest
+https://energydrinkratings.com/drinks/kill-cliff-spicy-pineapple  200  matches manifest
+https://energydrinkratings.com/drinks/bang-american-berry  200  matches manifest
+https://energydrinkratings.com/drinks/rite-energy-white-peach  200  matches manifest
+https://energydrinkratings.com/drinks/rite-energy-watermelon-lime  200  matches manifest
+https://energydrinkratings.com/drinks/rite-energy-strawberry  200  matches manifest
+https://energydrinkratings.com/drinks/rite-energy-lemon-lime  200  matches manifest
+https://energydrinkratings.com/drinks/rite-energy-blue-raspberry  200  matches manifest
+https://energydrinkratings.com/drinks/rite-energy-blackberry-lemonade  200  matches manifest
+https://energydrinkratings.com/drinks/gigli-daily-lift-strawberry-yuzu  200  matches manifest
+https://energydrinkratings.com/drinks/gigli-daily-lift-mango-peach  200  matches manifest
+https://energydrinkratings.com/drinks/bang-blood-orange-sorbet  200  matches manifest
+https://energydrinkratings.com/drinks/mateina-mint-limeade  200  matches manifest
+https://energydrinkratings.com/drinks/mateina-lemon-original  200  matches manifest
+https://energydrinkratings.com/drinks/wild-power-zero-sugar  200  matches manifest
+https://energydrinkratings.com/drinks/spacetime-peach-black-tea  200  matches manifest

@@ -1,0 +1,12 @@
+Checked 2026-12-06 ~1:45 PM ET: HTTP status. Caffeine/sugar/calories/size in the page title+body match the manifest; each featured drink page says "Nobody has rated this yet".
+https://energydrinkratings.com/brands/mother?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_11_29&utm_content=mother  200
+https://energydrinkratings.com/brands/mother?utm_source=pinterest&utm_medium=social&utm_campaign=edr_weekly_new_2026_11_29&utm_content=mother  200
+https://energydrinkratings.com/brands/mother?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_11_29&utm_content=mother  200
+https://energydrinkratings.com/brands/stacker2?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_11_29&utm_content=stacker2  200
+https://energydrinkratings.com/brands/stacker2?utm_source=pinterest&utm_medium=social&utm_campaign=edr_weekly_new_2026_11_29&utm_content=stacker2  200
+https://energydrinkratings.com/brands/stacker2?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_11_29&utm_content=stacker2  200
+https://energydrinkratings.com/drinks/mother-frosty-berry  200
+https://energydrinkratings.com/drinks/mother-lava-guava  200
+https://energydrinkratings.com/drinks/mother-original  200
+https://energydrinkratings.com/drinks/stacker2-dirty-energy-soda-zero-sugar-blue-razz-cream  200
+https://energydrinkratings.com/drinks/stacker2-dirty-energy-soda-zero-sugar-root-beer-cream  200

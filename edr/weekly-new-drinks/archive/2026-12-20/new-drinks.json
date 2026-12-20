@@ -1,0 +1,896 @@
+{
+  "status": "new-drinks",
+  "generatedAt": "2026-12-20T17:00:31.164Z",
+  "runDate": "2026-12-20",
+  "weekLabel": "Dec 13 to Dec 20",
+  "windowStart": "2026-12-13",
+  "count": 33,
+  "dateBasis": "last update of the page when first seen live (approximate to the day)",
+  "site": "https://energydrinkratings.com",
+  "newPageUrl": "https://energydrinkratings.com/new",
+  "posterFile": "poster.png",
+  "posterUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/poster.png",
+  "rawBase": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/",
+  "note": "Facts are label values from EnergyDrinkRatings. Quote caffeine and sugar as labeled, attribute to EnergyDrinkRatings, and do not call any caffeine amount safe for a particular person. datePublished is the day the drink went live for visitors (approximate to the day: the site keeps no separate publish timestamp); liveDetectedOn is the run that first saw it live.",
+  "drinks": [
+    {
+      "name": "Red Bull The Spring Edition, Cherry Sakura",
+      "brand": "Red Bull",
+      "slug": "red-bull-the-spring-edition-cherry-sakura",
+      "datePublished": "2026-12-20",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/red-bull-the-spring-edition-cherry-sakura",
+      "trackedUrl": "https://energydrinkratings.com/drinks/red-bull-the-spring-edition-cherry-sakura?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=red-bull-the-spring-edition-cherry-sakura",
+      "imageFile": "images/red-bull-the-spring-edition-cherry-sakura.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/red-bull-the-spring-edition-cherry-sakura.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/973abfab-338d-4799-ae45-0d85939df29b-front-single-2026-12-20.jpg",
+      "whatsNew": "New Red Bull flavor; the site now lists 29 Red Bull drinks. 114 mg caffeine per 12 fl oz, 38 g sugar, 160 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "114 mg caffeine",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 114,
+        "sugarG": 38,
+        "calories": 160,
+        "servingSizeFlOz": 12,
+        "sugarFree": false,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Monster Energy Java Dubai Chocolate",
+      "brand": "Monster Energy",
+      "slug": "monster-energy-java-dubai-chocolate",
+      "datePublished": "2026-12-20",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/monster-energy-java-dubai-chocolate",
+      "trackedUrl": "https://energydrinkratings.com/drinks/monster-energy-java-dubai-chocolate?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=monster-energy-java-dubai-chocolate",
+      "imageFile": "images/monster-energy-java-dubai-chocolate.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/monster-energy-java-dubai-chocolate.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/17e2c73b-989c-4c96-87d7-b716562ab6a3-front-single-2026-12-20.jpg",
+      "whatsNew": "New Monster Energy flavor; the site now lists 66 Monster Energy drinks. 200 mg caffeine per 15 fl oz, 33 g sugar, 220 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "200 mg caffeine"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 33,
+        "calories": 220,
+        "servingSizeFlOz": 15,
+        "sugarFree": false,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Monster Killer Brew Loca Moca",
+      "brand": "Monster Energy",
+      "slug": "monster-killer-brew-loca-moca",
+      "datePublished": "2026-12-20",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/monster-killer-brew-loca-moca",
+      "trackedUrl": "https://energydrinkratings.com/drinks/monster-killer-brew-loca-moca?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=monster-killer-brew-loca-moca",
+      "imageFile": "images/monster-killer-brew-loca-moca.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/monster-killer-brew-loca-moca.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/54bf769a-f0c0-429c-a71e-f79d9d087e66-front-single-2026-12-20.jpg",
+      "whatsNew": "New Monster Energy flavor; the site now lists 66 Monster Energy drinks. 300 mg caffeine per 15 fl oz, 35 g sugar, 220 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "300 mg caffeine"
+      ],
+      "facts": {
+        "caffeineMg": 300,
+        "sugarG": 35,
+        "calories": 220,
+        "servingSizeFlOz": 15,
+        "sugarFree": false,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "BUM Energy Lychee Martini",
+      "brand": "BUM Energy",
+      "slug": "bum-energy-lychee-martini",
+      "datePublished": "2026-12-20",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/bum-energy-lychee-martini",
+      "trackedUrl": "https://energydrinkratings.com/drinks/bum-energy-lychee-martini?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=bum-energy-lychee-martini",
+      "imageFile": "images/bum-energy-lychee-martini.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/bum-energy-lychee-martini.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/33e79077-d2ab-46c4-afdd-0f3a171c5ea5-front-single-2026-12-20.jpg",
+      "whatsNew": "New BUM Energy flavor; the site now lists 22 BUM Energy drinks. 112 mg caffeine per 12 fl oz, zero sugar, 5 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "112 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 112,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Mateina Mango Key Lime",
+      "brand": "Mateina",
+      "slug": "mateina-mango-key-lime",
+      "datePublished": "2026-12-20",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/mateina-mango-key-lime",
+      "trackedUrl": "https://energydrinkratings.com/drinks/mateina-mango-key-lime?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=mateina-mango-key-lime",
+      "imageFile": "images/mateina-mango-key-lime.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/mateina-mango-key-lime.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/submitted/250d9f65-7423-478e-b7de-6acb97cded19.png",
+      "whatsNew": "New Mateina flavor; the site now lists 5 Mateina drinks. 120 mg caffeine per 12 fl oz, zero sugar, 20 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "120 mg caffeine",
+        "zero sugar"
+      ],
+      "facts": {
+        "caffeineMg": 120,
+        "sugarG": 0,
+        "calories": 20,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Mateina Peach Passion",
+      "brand": "Mateina",
+      "slug": "mateina-peach-passion",
+      "datePublished": "2026-12-20",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/mateina-peach-passion",
+      "trackedUrl": "https://energydrinkratings.com/drinks/mateina-peach-passion?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=mateina-peach-passion",
+      "imageFile": "images/mateina-peach-passion.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/mateina-peach-passion.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/submitted/d52877a4-8ad6-4cc5-bfae-1e4eab365524.jpg",
+      "whatsNew": "New Mateina flavor; the site now lists 5 Mateina drinks. 120 mg caffeine per 12 fl oz, zero sugar, 20 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "120 mg caffeine",
+        "zero sugar"
+      ],
+      "facts": {
+        "caffeineMg": 120,
+        "sugarG": 0,
+        "calories": 20,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Yerba Madre Mango Fuego",
+      "brand": "Yerba Madre",
+      "slug": "yerba-madre-mango-fuego",
+      "datePublished": "2026-12-17",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/yerba-madre-mango-fuego",
+      "trackedUrl": "https://energydrinkratings.com/drinks/yerba-madre-mango-fuego?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=yerba-madre-mango-fuego",
+      "imageFile": "images/yerba-madre-mango-fuego.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/yerba-madre-mango-fuego.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/5f732dfc-ac85-460e-a6ce-39f607f87346-front-single-2026-12-17.jpg",
+      "whatsNew": "New brand on the site: Yerba Madre (10 flavors added in this update). 150 mg caffeine per 15.5 fl oz, 19 g sugar, 90 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 19,
+        "calories": 90,
+        "servingSizeFlOz": 15.5,
+        "sugarFree": false,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Yerba Madre Peach Revival",
+      "brand": "Yerba Madre",
+      "slug": "yerba-madre-peach-revival",
+      "datePublished": "2026-12-17",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/yerba-madre-peach-revival",
+      "trackedUrl": "https://energydrinkratings.com/drinks/yerba-madre-peach-revival?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=yerba-madre-peach-revival",
+      "imageFile": "images/yerba-madre-peach-revival.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/yerba-madre-peach-revival.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/b9612b8c-99c1-4d6b-8dd9-8dc5924ed0e9-front-single-2026-12-17.jpg",
+      "whatsNew": "New brand on the site: Yerba Madre (10 flavors added in this update). 150 mg caffeine per 15.5 fl oz, 3 g sugar, 15 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 3,
+        "calories": 15,
+        "servingSizeFlOz": 15.5,
+        "sugarFree": false,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Yerba Madre Awakening Orange",
+      "brand": "Yerba Madre",
+      "slug": "yerba-madre-awakening-orange",
+      "datePublished": "2026-12-17",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/yerba-madre-awakening-orange",
+      "trackedUrl": "https://energydrinkratings.com/drinks/yerba-madre-awakening-orange?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=yerba-madre-awakening-orange",
+      "imageFile": "images/yerba-madre-awakening-orange.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/yerba-madre-awakening-orange.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/ada52b55-ead7-42f0-8f2e-1e8a70a9fa73-front-single-2026-12-17.jpg",
+      "whatsNew": "New brand on the site: Yerba Madre (10 flavors added in this update). 150 mg caffeine per 15.5 fl oz, 28 g sugar, 120 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 28,
+        "calories": 120,
+        "servingSizeFlOz": 15.5,
+        "sugarFree": false,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Yerba Madre Original Yerba Unsweetened",
+      "brand": "Yerba Madre",
+      "slug": "yerba-madre-original-yerba-unsweetened",
+      "datePublished": "2026-12-17",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/yerba-madre-original-yerba-unsweetened",
+      "trackedUrl": "https://energydrinkratings.com/drinks/yerba-madre-original-yerba-unsweetened?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=yerba-madre-original-yerba-unsweetened",
+      "imageFile": "images/yerba-madre-original-yerba-unsweetened.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/yerba-madre-original-yerba-unsweetened.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/cc69bc73-3465-44c9-bff6-126cbe43353c-front-single-2026-12-17.jpg",
+      "whatsNew": "New brand on the site: Yerba Madre (10 flavors added in this update). 150 mg caffeine per 15.5 fl oz, 1 g sugar, 10 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 1,
+        "calories": 10,
+        "servingSizeFlOz": 15.5,
+        "sugarFree": false,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Yerba Madre Lower-Sugar Enlighten Mint",
+      "brand": "Yerba Madre",
+      "slug": "yerba-madre-lower-sugar-enlighten-mint",
+      "datePublished": "2026-12-17",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/yerba-madre-lower-sugar-enlighten-mint",
+      "trackedUrl": "https://energydrinkratings.com/drinks/yerba-madre-lower-sugar-enlighten-mint?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=yerba-madre-lower-sugar-enlighten-mint",
+      "imageFile": "images/yerba-madre-lower-sugar-enlighten-mint.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/yerba-madre-lower-sugar-enlighten-mint.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/0622dcbc-6c03-464e-932c-493893a09a43-front-single-2026-12-17.jpg",
+      "whatsNew": "New brand on the site: Yerba Madre (10 flavors added in this update). 150 mg caffeine per 15.5 fl oz, 2 g sugar, 20 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 2,
+        "calories": 20,
+        "servingSizeFlOz": 15.5,
+        "sugarFree": false,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Yerba Madre Bravo Mango",
+      "brand": "Yerba Madre",
+      "slug": "yerba-madre-bravo-mango",
+      "datePublished": "2026-12-17",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/yerba-madre-bravo-mango",
+      "trackedUrl": "https://energydrinkratings.com/drinks/yerba-madre-bravo-mango?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=yerba-madre-bravo-mango",
+      "imageFile": "images/yerba-madre-bravo-mango.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/yerba-madre-bravo-mango.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/3911ce56-9917-4fa9-8ac7-7ba6afad0ffd-front-single-2026-12-17.jpg",
+      "whatsNew": "New brand on the site: Yerba Madre (10 flavors added in this update). 150 mg caffeine per 15.5 fl oz, 2 g sugar, 15 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 2,
+        "calories": 15,
+        "servingSizeFlOz": 15.5,
+        "sugarFree": false,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Yerba Madre Passionfruit Coconut",
+      "brand": "Yerba Madre",
+      "slug": "yerba-madre-passionfruit-coconut",
+      "datePublished": "2026-12-17",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/yerba-madre-passionfruit-coconut",
+      "trackedUrl": "https://energydrinkratings.com/drinks/yerba-madre-passionfruit-coconut?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=yerba-madre-passionfruit-coconut",
+      "imageFile": "images/yerba-madre-passionfruit-coconut.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/yerba-madre-passionfruit-coconut.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/ef432c0c-2eb6-4f4f-84a3-85d6a01e6933-front-single-2026-12-17.jpg",
+      "whatsNew": "New brand on the site: Yerba Madre (10 flavors added in this update). 150 mg caffeine per 15.5 fl oz, 1 g sugar, 20 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 1,
+        "calories": 20,
+        "servingSizeFlOz": 15.5,
+        "sugarFree": false,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Yerba Madre Lemon Elation",
+      "brand": "Yerba Madre",
+      "slug": "yerba-madre-lemon-elation",
+      "datePublished": "2026-12-17",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/yerba-madre-lemon-elation",
+      "trackedUrl": "https://energydrinkratings.com/drinks/yerba-madre-lemon-elation?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=yerba-madre-lemon-elation",
+      "imageFile": "images/yerba-madre-lemon-elation.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/yerba-madre-lemon-elation.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/4c56a59b-3740-4376-9f53-a6909b83614e-front-single-2026-12-17.jpg",
+      "whatsNew": "New brand on the site: Yerba Madre (10 flavors added in this update). 150 mg caffeine per 15.5 fl oz, 24 g sugar, 100 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 24,
+        "calories": 100,
+        "servingSizeFlOz": 15.5,
+        "sugarFree": false,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Yerba Madre Bluephoria",
+      "brand": "Yerba Madre",
+      "slug": "yerba-madre-bluephoria",
+      "datePublished": "2026-12-17",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/yerba-madre-bluephoria",
+      "trackedUrl": "https://energydrinkratings.com/drinks/yerba-madre-bluephoria?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=yerba-madre-bluephoria",
+      "imageFile": "images/yerba-madre-bluephoria.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/yerba-madre-bluephoria.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/7e022383-43b7-4190-a871-f70a1d6ab6f7-front-single-2026-12-17.jpg",
+      "whatsNew": "New brand on the site: Yerba Madre (10 flavors added in this update). 150 mg caffeine per 15.5 fl oz, 28 g sugar, 120 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 28,
+        "calories": 120,
+        "servingSizeFlOz": 15.5,
+        "sugarFree": false,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Yerba Madre Revel Berry",
+      "brand": "Yerba Madre",
+      "slug": "yerba-madre-revel-berry",
+      "datePublished": "2026-12-17",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/yerba-madre-revel-berry",
+      "trackedUrl": "https://energydrinkratings.com/drinks/yerba-madre-revel-berry?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=yerba-madre-revel-berry",
+      "imageFile": "images/yerba-madre-revel-berry.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/yerba-madre-revel-berry.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/453c5464-8251-420e-be02-949a577e1166-front-single-2026-12-17.jpg",
+      "whatsNew": "New brand on the site: Yerba Madre (10 flavors added in this update). 150 mg caffeine per 15.5 fl oz, 28 g sugar, 120 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 28,
+        "calories": 120,
+        "servingSizeFlOz": 15.5,
+        "sugarFree": false,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Bucked Up Babe Cherry Blossom",
+      "brand": "Bucked Up",
+      "slug": "bucked-up-babe-cherry-blossom",
+      "datePublished": "2026-12-17",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/bucked-up-babe-cherry-blossom",
+      "trackedUrl": "https://energydrinkratings.com/drinks/bucked-up-babe-cherry-blossom?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=bucked-up-babe-cherry-blossom",
+      "imageFile": "images/bucked-up-babe-cherry-blossom.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/bucked-up-babe-cherry-blossom.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/517e394c-f9b1-46cd-bedb-6442adeac867-front-single-2026-12-17-v2.jpg",
+      "whatsNew": "New Bucked Up flavor; the site now lists 39 Bucked Up drinks. 150 mg caffeine per 12 fl oz, zero sugar, 5 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "150 mg caffeine",
+        "zero sugar"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Bucked Up Babe Raspberry Twist",
+      "brand": "Bucked Up",
+      "slug": "bucked-up-babe-raspberry-twist",
+      "datePublished": "2026-12-17",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/bucked-up-babe-raspberry-twist",
+      "trackedUrl": "https://energydrinkratings.com/drinks/bucked-up-babe-raspberry-twist?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=bucked-up-babe-raspberry-twist",
+      "imageFile": "images/bucked-up-babe-raspberry-twist.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/bucked-up-babe-raspberry-twist.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/d32e39df-aeea-427b-a9a2-b9da80f3b8b9-front-single-2026-12-17-v2.jpg",
+      "whatsNew": "New Bucked Up flavor; the site now lists 39 Bucked Up drinks. 150 mg caffeine per 12 fl oz, zero sugar, 5 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "150 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Bucked Up Energy Grape Gainz",
+      "brand": "Bucked Up",
+      "slug": "bucked-up-energy-grape-gainz",
+      "datePublished": "2026-12-17",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/bucked-up-energy-grape-gainz",
+      "trackedUrl": "https://energydrinkratings.com/drinks/bucked-up-energy-grape-gainz?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=bucked-up-energy-grape-gainz",
+      "imageFile": "images/bucked-up-energy-grape-gainz.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/bucked-up-energy-grape-gainz.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/8a46df8f-aef5-41d7-8bf2-6a337babcb0f-front-single-2026-12-17.jpg",
+      "whatsNew": "New Bucked Up flavor; the site now lists 39 Bucked Up drinks. 300 mg caffeine per 16 fl oz, zero sugar, 0 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "300 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 300,
+        "sugarG": 0,
+        "calories": 0,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "FLRT Citrus Kiss",
+      "brand": "FLRT Energy",
+      "slug": "flrt-citrus-kiss",
+      "datePublished": "2026-12-17",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/flrt-citrus-kiss",
+      "trackedUrl": "https://energydrinkratings.com/drinks/flrt-citrus-kiss?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=flrt-citrus-kiss",
+      "imageFile": "images/flrt-citrus-kiss.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/flrt-citrus-kiss.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/submitted/cef49834-11d4-499a-80a3-337bf32e05eb.jpg",
+      "whatsNew": "New FLRT Energy flavor; the site now lists 7 FLRT Energy drinks. 200 mg caffeine per 12 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "FLRT Blue Snowcone",
+      "brand": "FLRT Energy",
+      "slug": "flrt-blue-snowcone",
+      "datePublished": "2026-12-17",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/flrt-blue-snowcone",
+      "trackedUrl": "https://energydrinkratings.com/drinks/flrt-blue-snowcone?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=flrt-blue-snowcone",
+      "imageFile": "images/flrt-blue-snowcone.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/flrt-blue-snowcone.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/c7c66f02-84cf-414b-99df-e72bcf137671-front-2026-12-16.jpg",
+      "whatsNew": "New FLRT Energy flavor; the site now lists 7 FLRT Energy drinks. 200 mg caffeine per 12 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Crani-Yum Variety Pack",
+      "brand": "Crani-Yum",
+      "slug": "crani-yum-variety-pack",
+      "datePublished": "2026-12-20",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/crani-yum-variety-pack",
+      "trackedUrl": "https://energydrinkratings.com/drinks/crani-yum-variety-pack?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=crani-yum-variety-pack",
+      "imageFile": "images/crani-yum-variety-pack.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/crani-yum-variety-pack.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/a448d3ef-4094-47f0-aae5-0b35cbd0d263-front-single-2026-12-16.jpg",
+      "whatsNew": "New brand on the site: Crani-Yum (7 flavors added in this update). 150 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Crani-Yum Strawberries & Cream",
+      "brand": "Crani-Yum",
+      "slug": "crani-yum-strawberries-cream",
+      "datePublished": "2026-12-16",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/crani-yum-strawberries-cream",
+      "trackedUrl": "https://energydrinkratings.com/drinks/crani-yum-strawberries-cream?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=crani-yum-strawberries-cream",
+      "imageFile": "images/crani-yum-strawberries-cream.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/crani-yum-strawberries-cream.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/30b509cb-ad94-407f-aa64-2c73dfb13eca-front-single-2026-12-16.jpg",
+      "whatsNew": "New brand on the site: Crani-Yum (7 flavors added in this update). 150 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). 1 rating so far.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 1
+    },
+    {
+      "name": "Crani-Yum Cran Grape",
+      "brand": "Crani-Yum",
+      "slug": "crani-yum-cran-grape",
+      "datePublished": "2026-12-16",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/crani-yum-cran-grape",
+      "trackedUrl": "https://energydrinkratings.com/drinks/crani-yum-cran-grape?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=crani-yum-cran-grape",
+      "imageFile": "images/crani-yum-cran-grape.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/crani-yum-cran-grape.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/b5583f95-be8e-455e-b080-db75069632c1-front-single-2026-12-16.jpg",
+      "whatsNew": "New brand on the site: Crani-Yum (7 flavors added in this update). 150 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Crani-Yum Melon Crisp",
+      "brand": "Crani-Yum",
+      "slug": "crani-yum-melon-crisp",
+      "datePublished": "2026-12-16",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/crani-yum-melon-crisp",
+      "trackedUrl": "https://energydrinkratings.com/drinks/crani-yum-melon-crisp?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=crani-yum-melon-crisp",
+      "imageFile": "images/crani-yum-melon-crisp.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/crani-yum-melon-crisp.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/50a24e49-c0cc-44eb-9f3e-5231af00da21-front-single-2026-12-16.jpg",
+      "whatsNew": "New brand on the site: Crani-Yum (7 flavors added in this update). 150 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). 1 rating so far.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 1
+    },
+    {
+      "name": "Crani-Yum Blue Twist",
+      "brand": "Crani-Yum",
+      "slug": "crani-yum-blue-twist",
+      "datePublished": "2026-12-16",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/crani-yum-blue-twist",
+      "trackedUrl": "https://energydrinkratings.com/drinks/crani-yum-blue-twist?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=crani-yum-blue-twist",
+      "imageFile": "images/crani-yum-blue-twist.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/crani-yum-blue-twist.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/3d246655-e93e-427f-85f7-3955c45e62ad-front-single-2026-12-16.jpg",
+      "whatsNew": "New brand on the site: Crani-Yum (7 flavors added in this update). 150 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Crani-Yum Dr Yum",
+      "brand": "Crani-Yum",
+      "slug": "crani-yum-dr-yum",
+      "datePublished": "2026-12-16",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/crani-yum-dr-yum",
+      "trackedUrl": "https://energydrinkratings.com/drinks/crani-yum-dr-yum?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=crani-yum-dr-yum",
+      "imageFile": "images/crani-yum-dr-yum.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/crani-yum-dr-yum.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/b617d87e-04ba-430f-8424-2f9939f9d4f9-front-single-2026-12-16.jpg",
+      "whatsNew": "New brand on the site: Crani-Yum (7 flavors added in this update). 150 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Crani-Yum Original Citrus",
+      "brand": "Crani-Yum",
+      "slug": "crani-yum-original-citrus",
+      "datePublished": "2026-12-16",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/crani-yum-original-citrus",
+      "trackedUrl": "https://energydrinkratings.com/drinks/crani-yum-original-citrus?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=crani-yum-original-citrus",
+      "imageFile": "images/crani-yum-original-citrus.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/crani-yum-original-citrus.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/4a54d05b-e133-4c90-adcb-60734f991368-front-single-2026-12-16.jpg",
+      "whatsNew": "New brand on the site: Crani-Yum (7 flavors added in this update). 150 mg caffeine per 16 fl oz, zero sugar, 5 calories, carbonated (label values). 1 rating so far.",
+      "tags": [
+        "new brand",
+        "150 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 150,
+        "sugarG": 0,
+        "calories": 5,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 1
+    },
+    {
+      "name": "Bloom Nutrition Cotton Candy",
+      "brand": "Bloom Nutrition",
+      "slug": "bloom-nutrition-cotton-candy",
+      "datePublished": "2026-12-15",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/bloom-nutrition-cotton-candy",
+      "trackedUrl": "https://energydrinkratings.com/drinks/bloom-nutrition-cotton-candy?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=bloom-nutrition-cotton-candy",
+      "imageFile": "images/bloom-nutrition-cotton-candy.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/bloom-nutrition-cotton-candy.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/3803a893-24d1-4dba-8a9b-3d60893d5548-front-single-2026-12-15.jpg",
+      "whatsNew": "New Bloom Nutrition flavor; the site now lists 13 Bloom Nutrition drinks. 180 mg caffeine per 12 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "180 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 180,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 12,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "3D Energy Orange Cream Sulek Edition",
+      "brand": "3D Energy",
+      "slug": "3d-energy-orange-cream-sulek-edition",
+      "datePublished": "2026-12-16",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/3d-energy-orange-cream-sulek-edition",
+      "trackedUrl": "https://energydrinkratings.com/drinks/3d-energy-orange-cream-sulek-edition?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=3d-energy-orange-cream-sulek-edition",
+      "imageFile": "images/3d-energy-orange-cream-sulek-edition.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/3d-energy-orange-cream-sulek-edition.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/c8516da7-5579-46f1-83fc-12972837da46-front-retailer-2026-12-16.jpg",
+      "whatsNew": "New 3D Energy flavor; the site now lists 20 3D Energy drinks. 200 mg caffeine per 16 fl oz, zero sugar, 10 calories, carbonated (label values). 1 rating so far.",
+      "tags": [
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 1
+    },
+    {
+      "name": "G Fuel Blue Raspberry Push Pop",
+      "brand": "G Fuel",
+      "slug": "g-fuel-blue-raspberry-push-pop",
+      "datePublished": "2026-12-20",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/g-fuel-blue-raspberry-push-pop",
+      "trackedUrl": "https://energydrinkratings.com/drinks/g-fuel-blue-raspberry-push-pop?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=g-fuel-blue-raspberry-push-pop",
+      "imageFile": "images/g-fuel-blue-raspberry-push-pop.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/g-fuel-blue-raspberry-push-pop.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/f4944ee3-2ae6-4f95-91f6-d199a86094ec-front-single-2026-12-11.jpg",
+      "whatsNew": "New G Fuel flavor; the site now lists 25 G Fuel drinks. 200 mg caffeine per 16 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "200 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "Lucky Energy Peach",
+      "brand": "Lucky Energy",
+      "slug": "lucky-energy-peach",
+      "datePublished": "2026-12-20",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/lucky-energy-peach",
+      "trackedUrl": "https://energydrinkratings.com/drinks/lucky-energy-peach?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=lucky-energy-peach",
+      "imageFile": "images/lucky-energy-peach.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/lucky-energy-peach.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/submitted/9caddb00-07b0-41e6-8736-33aedf286889.jpg",
+      "whatsNew": "New Lucky Energy flavor; the site now lists 15 Lucky Energy drinks. 200 mg caffeine per 16 fl oz, zero sugar, 0 calories (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "200 mg caffeine",
+        "zero sugar"
+      ],
+      "facts": {
+        "caffeineMg": 200,
+        "sugarG": 0,
+        "calories": 0,
+        "servingSizeFlOz": 16,
+        "sugarFree": true,
+        "carbonated": false
+      },
+      "ratingCount": 0
+    },
+    {
+      "name": "XL Energy Drink Mango",
+      "brand": "XL Energy",
+      "slug": "xl-energy-drink-mango",
+      "datePublished": "2026-12-20",
+      "liveDetectedOn": "2026-12-20",
+      "pageUrl": "https://energydrinkratings.com/drinks/xl-energy-drink-mango",
+      "trackedUrl": "https://energydrinkratings.com/drinks/xl-energy-drink-mango?utm_source=grok&utm_medium=social&utm_campaign=edr_new_weekly_2026-12-20&utm_content=xl-energy-drink-mango",
+      "imageFile": "images/xl-energy-drink-mango.jpg",
+      "imageRawUrl": "https://raw.githubusercontent.com/Tom62g/social-images/main/edr/weekly-new-drinks/latest/images/xl-energy-drink-mango.jpg",
+      "imageUrl": "https://energydrinkratings.com/images/curated/f184fb2e-f5ff-46ae-a5ce-021fac4abb3a-front-2026-12-08.jpg",
+      "whatsNew": "New XL Energy flavor; the site now lists 4 XL Energy drinks. 78.75 mg caffeine per 8.4 fl oz, zero sugar, 10 calories, carbonated (label values). No ratings yet, so the first rating counts for a lot.",
+      "tags": [
+        "78.75 mg caffeine",
+        "zero sugar",
+        "carbonated"
+      ],
+      "facts": {
+        "caffeineMg": 78.75,
+        "sugarG": 0,
+        "calories": 10,
+        "servingSizeFlOz": 8.4,
+        "sugarFree": true,
+        "carbonated": true
+      },
+      "ratingCount": 0
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "generatedOn": "2026-12-20",
+  "batchesCovered": [
+    {
+      "runDate": "2026-12-13",
+      "commit": "1730b9c",
+      "weekLabel": "Dec 6 to Dec 13",
+      "count": 65,
+      "status": "new-drinks"
+    },
+    {
+      "runDate": "2026-12-20",
+      "commit": "bbdb873",
+      "weekLabel": "Dec 13 to Dec 20",
+      "count": 33,
+      "status": "new-drinks"
+    }
+  ],
+  "status": "DRAFTS for review — nothing published, scheduled, or added to Buffer or any queue",
+  "themes": [
+    {
+      "id": "01-dec20-big-brand-drops",
+      "batch": "2026-12-20",
+      "title": "Dubai Chocolate Monster or Cherry Sakura Red Bull?",
+      "featuredDrinks": [
+        "red-bull-the-spring-edition-cherry-sakura",
+        "monster-energy-java-dubai-chocolate",
+        "monster-killer-brew-loca-moca"
+      ],
+      "graphics": {
+        "pinterest": "graphics/01-dec20-big-brand-drops-pinterest-1000x1500.jpg",
+        "square": "graphics/01-dec20-big-brand-drops-square-1000.jpg"
+      },
+      "links": {
+        "facebook": "https://energydrinkratings.com/new?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_20&utm_content=big-brand-drops",
+        "threads": "https://energydrinkratings.com/new?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_20&utm_content=big-brand-drops",
+        "pinterest": "https://energydrinkratings.com/new?utm_source=pinterest&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_20&utm_content=big-brand-drops"
+      },
+      "pinterestBoard": "Energy Drinks"
+    },
+    {
+      "id": "02-dec20-zero-sugar-sweets",
+      "batch": "2026-12-20",
+      "title": "Zero-Sugar Sweets: Cotton Candy, Orange Cream or Blue Snowcone?",
+      "featuredDrinks": [
+        "bucked-up-babe-cherry-blossom",
+        "bloom-nutrition-cotton-candy",
+        "3d-energy-orange-cream-sulek-edition",
+        "flrt-blue-snowcone"
+      ],
+      "graphics": {
+        "pinterest": "graphics/02-dec20-zero-sugar-sweets-pinterest-1000x1500.jpg",
+        "square": "graphics/02-dec20-zero-sugar-sweets-square-1000.jpg"
+      },
+      "links": {
+        "facebook": "https://energydrinkratings.com/new?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_20&utm_content=zero-sugar-sweets",
+        "threads": "https://energydrinkratings.com/new?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_20&utm_content=zero-sugar-sweets",
+        "pinterest": "https://energydrinkratings.com/new?utm_source=pinterest&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_20&utm_content=zero-sugar-sweets"
+      },
+      "pinterestBoard": "Energy Drinks"
+    },
+    {
+      "id": "03-dec13-cereal-candy-fruit",
+      "batch": "2026-12-13",
+      "title": "Cereal-Milk C4 Minis or Watermelon Candy Liquid Death?",
+      "featuredDrinks": [
+        "c4-energy-cereal-minis-berry-da-loot",
+        "c4-energy-cereal-minis-buzzin-honey-os",
+        "liquid-death-watermelon-candy",
+        "celsius-sparkling-cranberry-apple"
+      ],
+      "graphics": {
+        "pinterest": "graphics/03-dec13-cereal-candy-fruit-pinterest-1000x1500.jpg",
+        "square": "graphics/03-dec13-cereal-candy-fruit-square-1000.jpg"
+      },
+      "links": {
+        "facebook": "https://energydrinkratings.com/new?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_13&utm_content=cereal-candy-fruit",
+        "threads": "https://energydrinkratings.com/new?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_13&utm_content=cereal-candy-fruit",
+        "pinterest": "https://energydrinkratings.com/new?utm_source=pinterest&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_13&utm_content=cereal-candy-fruit"
+      },
+      "pinterestBoard": "Energy Drinks"
+    },
+    {
+      "id": "04-dec13-high-caffeine-drops",
+      "batch": "2026-12-13",
+      "title": "200 mg, 344 mg, or 350 mg? High-Caffeine Additions on EDR",
+      "featuredDrinks": [
+        "gorilla-mind-rocket-frost",
+        "wired-x-344-berry-rush",
+        "spike-hardcore-energy-original"
+      ],
+      "graphics": {
+        "pinterest": "graphics/04-dec13-high-caffeine-drops-pinterest-1000x1500.jpg",
+        "square": "graphics/04-dec13-high-caffeine-drops-square-1000.jpg"
+      },
+      "links": {
+        "facebook": "https://energydrinkratings.com/new?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_13&utm_content=high-caffeine-drops",
+        "threads": "https://energydrinkratings.com/new?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_13&utm_content=high-caffeine-drops",
+        "pinterest": "https://energydrinkratings.com/new?utm_source=pinterest&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_13&utm_content=high-caffeine-drops"
+      },
+      "pinterestBoard": "Energy Drinks"
+    }
+  ]
+}

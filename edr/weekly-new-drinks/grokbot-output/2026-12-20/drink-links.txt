@@ -1,0 +1,24 @@
+# Verified Live EDR Links (checked 2026-12-20, all HTTP 200 OK)
+New page: https://energydrinkratings.com/new
+
+## 01-dec20-big-brand-drops (batch 2026-12-20)
+- Red Bull The Spring Edition, Cherry Sakura (114 mg caf, 38 g sugar, 12 fl oz): https://energydrinkratings.com/drinks/red-bull-the-spring-edition-cherry-sakura
+- Monster Energy Java Dubai Chocolate (200 mg caf, 33 g sugar, 15 fl oz): https://energydrinkratings.com/drinks/monster-energy-java-dubai-chocolate
+- Monster Killer Brew Loca Moca (300 mg caf, 35 g sugar, 15 fl oz): https://energydrinkratings.com/drinks/monster-killer-brew-loca-moca
+
+## 02-dec20-zero-sugar-sweets (batch 2026-12-20)
+- Bucked Up Babe Cherry Blossom (150 mg caf, 0 g sugar, 12 fl oz): https://energydrinkratings.com/drinks/bucked-up-babe-cherry-blossom
+- Bloom Nutrition Cotton Candy (180 mg caf, 0 g sugar, 12 fl oz): https://energydrinkratings.com/drinks/bloom-nutrition-cotton-candy
+- 3D Energy Orange Cream Sulek Edition (200 mg caf, 0 g sugar, 16 fl oz): https://energydrinkratings.com/drinks/3d-energy-orange-cream-sulek-edition
+- FLRT Blue Snowcone (200 mg caf, 0 g sugar, 12 fl oz): https://energydrinkratings.com/drinks/flrt-blue-snowcone
+
+## 03-dec13-cereal-candy-fruit (batch 2026-12-13)
+- C4 Energy Cereal Minis Berry Da Loot (100 mg caf, 0 g sugar, 8.4 fl oz): https://energydrinkratings.com/drinks/c4-energy-cereal-minis-berry-da-loot
+- C4 Energy Cereal Minis Buzzin' Honey O's (100 mg caf, 0 g sugar, 8.4 fl oz): https://energydrinkratings.com/drinks/c4-energy-cereal-minis-buzzin-honey-os
+- Liquid Death Watermelon Candy (100 mg caf, 0 g sugar, 12 fl oz): https://energydrinkratings.com/drinks/liquid-death-watermelon-candy
+- Celsius Sparkling Cranberry Apple (200 mg caf, 0 g sugar, 12 fl oz): https://energydrinkratings.com/drinks/celsius-sparkling-cranberry-apple
+
+## 04-dec13-high-caffeine-drops (batch 2026-12-13)
+- Gorilla Mind Rocket Frost (200 mg caf, 0 g sugar, 16 fl oz): https://energydrinkratings.com/drinks/gorilla-mind-rocket-frost
+- Wired X-344 Berry Rush (344 mg caf, 50 g sugar, 16 fl oz): https://energydrinkratings.com/drinks/wired-x-344-berry-rush
+- Spike Hardcore Energy Original (350 mg caf, 0 g sugar, 16 fl oz): https://energydrinkratings.com/drinks/spike-hardcore-energy-original

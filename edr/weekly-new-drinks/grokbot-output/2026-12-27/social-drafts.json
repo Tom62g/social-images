@@ -1,0 +1,104 @@
+{
+  "generatedOn": "2026-12-27",
+  "batchesCovered": [
+    {
+      "runDate": "2026-12-27",
+      "commit": "e287be4",
+      "weekLabel": "Dec 20 to Dec 27",
+      "count": 62,
+      "status": "new-drinks"
+    }
+  ],
+  "status": "DRAFTS for review — nothing published, scheduled, or added to Buffer or any queue",
+  "themes": [
+    {
+      "id": "01-lemonade-lineup",
+      "batch": "2026-12-27",
+      "title": "Lemon Freezie or Pink Lemonade?",
+      "featuredDrinks": [
+        "bloom-nutrition-lemon-freezie",
+        "c4-performance-energy-classic-lemonade",
+        "ryse-fuel-country-time-pink-lemonade",
+        "echelon-double-tap-tea-lemonade"
+      ],
+      "graphics": {
+        "pinterest": "graphics/01-lemonade-lineup-pinterest-1000x1500.jpg",
+        "square": "graphics/01-lemonade-lineup-square-1000.jpg"
+      },
+      "links": {
+        "facebook": "https://energydrinkratings.com/new?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_27&utm_content=lemonade-lineup",
+        "threads": "https://energydrinkratings.com/new?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_27&utm_content=lemonade-lineup",
+        "pinterest": "https://energydrinkratings.com/new?utm_source=pinterest&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_27&utm_content=lemonade-lineup"
+      },
+      "pinterestBoard": "Energy Drinks",
+      "captions": {
+        "facebook": "01-lemonade-lineup-facebook.txt",
+        "facebookFirstComment": "01-lemonade-lineup-facebook-first-comment.txt",
+        "threads": "01-lemonade-lineup-threads.txt",
+        "pinterestTitle": "01-lemonade-lineup-pinterest-title.txt",
+        "pinterestDescription": "01-lemonade-lineup-pinterest-description.txt",
+        "pinterestAlt": "01-lemonade-lineup-pinterest-alt.txt",
+        "pinterestBoardAndLink": "01-lemonade-lineup-pinterest-board-and-link.txt"
+      }
+    },
+    {
+      "id": "02-kool-aid-kiwi-lime-twister",
+      "batch": "2026-12-27",
+      "title": "Kool-Aid Cherry Limeade or Kiwi Lime?",
+      "featuredDrinks": [
+        "ryse-fuel-kool-aid-cherry-limeade",
+        "gorgie-alix-earles-kiwi-lime",
+        "c4-twister-pineapple"
+      ],
+      "graphics": {
+        "pinterest": "graphics/02-kool-aid-kiwi-lime-twister-pinterest-1000x1500.jpg",
+        "square": "graphics/02-kool-aid-kiwi-lime-twister-square-1000.jpg"
+      },
+      "links": {
+        "facebook": "https://energydrinkratings.com/new?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_27&utm_content=kool-aid-kiwi-lime-twister",
+        "threads": "https://energydrinkratings.com/new?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_27&utm_content=kool-aid-kiwi-lime-twister",
+        "pinterest": "https://energydrinkratings.com/new?utm_source=pinterest&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_27&utm_content=kool-aid-kiwi-lime-twister"
+      },
+      "pinterestBoard": "Energy Drinks",
+      "captions": {
+        "facebook": "02-kool-aid-kiwi-lime-twister-facebook.txt",
+        "facebookFirstComment": "02-kool-aid-kiwi-lime-twister-facebook-first-comment.txt",
+        "threads": "02-kool-aid-kiwi-lime-twister-threads.txt",
+        "pinterestTitle": "02-kool-aid-kiwi-lime-twister-pinterest-title.txt",
+        "pinterestDescription": "02-kool-aid-kiwi-lime-twister-pinterest-description.txt",
+        "pinterestAlt": "02-kool-aid-kiwi-lime-twister-pinterest-alt.txt",
+        "pinterestBoardAndLink": "02-kool-aid-kiwi-lime-twister-pinterest-board-and-link.txt"
+      }
+    },
+    {
+      "id": "03-new-brands-on-edr",
+      "batch": "2026-12-27",
+      "title": "Misfit, Versa or Sir Inkwell's?",
+      "featuredDrinks": [
+        "misfit-energy-your-year-2026",
+        "pescience-versa-watermelon-candy",
+        "pescience-versa-pineapple-guava",
+        "sir-inkwells-adaptogen-laser-lemonade-wild-berry"
+      ],
+      "graphics": {
+        "pinterest": "graphics/03-new-brands-on-edr-pinterest-1000x1500.jpg",
+        "square": "graphics/03-new-brands-on-edr-square-1000.jpg"
+      },
+      "links": {
+        "facebook": "https://energydrinkratings.com/new?utm_source=facebook&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_27&utm_content=new-brands-on-edr",
+        "threads": "https://energydrinkratings.com/new?utm_source=threads&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_27&utm_content=new-brands-on-edr",
+        "pinterest": "https://energydrinkratings.com/new?utm_source=pinterest&utm_medium=social&utm_campaign=edr_weekly_new_2026_12_27&utm_content=new-brands-on-edr"
+      },
+      "pinterestBoard": "Energy Drinks",
+      "captions": {
+        "facebook": "03-new-brands-on-edr-facebook.txt",
+        "facebookFirstComment": "03-new-brands-on-edr-facebook-first-comment.txt",
+        "threads": "03-new-brands-on-edr-threads.txt",
+        "pinterestTitle": "03-new-brands-on-edr-pinterest-title.txt",
+        "pinterestDescription": "03-new-brands-on-edr-pinterest-description.txt",
+        "pinterestAlt": "03-new-brands-on-edr-pinterest-alt.txt",
+        "pinterestBoardAndLink": "03-new-brands-on-edr-pinterest-board-and-link.txt"
+      }
+    }
+  ]
+}
